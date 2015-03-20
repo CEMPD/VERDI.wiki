@@ -1,2 +1,2 @@
 Welcome to the VERDI wiki!
-See Task List under Pages->
+<p> Developers, Please see Task List under Pages->
