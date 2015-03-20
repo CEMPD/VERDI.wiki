@@ -15,7 +15,7 @@ To Do List for VERDI 1.6 Release:
      - [ ] Task 3.2: Expand configuration options to include formatting axis labels
      - [ ] Task 3.3: Create a new default color palette for the Fast Tile Plot
      - [ ] Task 3.4: Improve the manner in which plot type buttons are enabled/disabled based on types of loaded datasets
-     - [ ] Task 3.5: Add a user-configurable time delay factor when animating the 3D Contour Plot similar to that used in the Fast Tile Plot
+     - [x] Task 3.5: Add a user-configurable time delay factor when animating the 3D Contour Plot similar to that used in the Fast Tile Plot
      - [ ] Task 3.6: Eliminate these bugs and add the ability to save contour plot animations back into VERDI
      - [ ] Task 3.7: Fix a persistent bug in the VERDI code where if a legend is turned off, and a plot configuration is changed in any way, the legend turns back on
 - [ ] Task 4: Add the ability to sum values through a vertical column
