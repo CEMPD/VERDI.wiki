@@ -3,8 +3,8 @@ Welcome to the VERDI wiki!
 To Do List for VERDI 1.6 Release:
 
 - [ ] Task 2: Correct and implement VERDI's ability to work with Shapefiles
-- [ ] Task 2.1: Completed “vector sampling increment” for vectors on Fast Tile Plot so user can specify every 3rd vector, every 10th vector, etc. to display on the Fast Tile Plot
-- [ ] Task 2.2: Drop the old BIN format along with the shape2bin utility distributed with VERDI
+     - [ ] Task 2.1: Completed “vector sampling increment” for vectors on Fast Tile Plot so user can specify every 3rd vector, every 10th vector, etc. to display on the Fast Tile Plot
+     - [ ] Task 2.2: Drop the old BIN format along with the shape2bin utility distributed with VERDI
 - [ ] Task 2.3: Correct how the Net CDF-Java library performs some conversions among projections
 - [ ] Task 2.4: Correct the Areal Interpolation Plot's "save" that exports the tile plot and values instead of the polygonal values and Shapefile
 - [ ] Task 2.5: Replace binary map files with similar Shapefiles
