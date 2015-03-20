@@ -5,19 +5,19 @@ To Do List for VERDI 1.6 Release:
 - [ ] Task 2: Correct and implement VERDI's ability to work with Shapefiles
      - [ ] Task 2.1: Completed “vector sampling increment” for vectors on Fast Tile Plot so user can specify every 3rd vector, every 10th vector, etc. to display on the Fast Tile Plot
      - [ ] Task 2.2: Drop the old BIN format along with the shape2bin utility distributed with VERDI
-- [ ] Task 2.3: Correct how the Net CDF-Java library performs some conversions among projections
-- [ ] Task 2.4: Correct the Areal Interpolation Plot's "save" that exports the tile plot and values instead of the polygonal values and Shapefile
-- [ ] Task 2.5: Replace binary map files with similar Shapefiles
-- [ ] Task 2.6: Include the ability for user-configuration of Shapefiles
-- [ ] Task 2.7: VERDI will be expanded to include a limited number of additional projections per discussions with the WACO
+     - [ ] Task 2.3: Correct how the Net CDF-Java library performs some conversions among projections
+     - [ ] Task 2.4: Correct the Areal Interpolation Plot's "save" that exports the tile plot and values instead of the polygonal values and Shapefile
+     - [ ] Task 2.5: Replace binary map files with similar Shapefiles
+     - [ ] Task 2.6: Include the ability for user-configuration of Shapefiles
+     - [ ] Task 2.7: VERDI will be expanded to include a limited number of additional projections per discussions with the WACO
 - [ ] Task 3: Improve VERDI's configure plot capabilities
-- [ ] Task 3.1: Connect each plot type to the new configuration panel to allow the user to configure titles, labels, and colors appropriate for each plot type
-- [ ] Task 3.2: Expand configuration options to include formatting axis labels
-- [ ] Task 3.3: Create a new default color palette for the Fast Tile Plot
-- [ ] Task 3.4: Improve the manner in which plot type buttons are enabled/disabled based on types of loaded datasets
-- [ ] Task 3.5: Add a user-configurable time delay factor when animating the 3D Contour Plot similar to that used in the Fast Tile Plot
-- [ ] Task 3.6: Eliminate these bugs and add the ability to save contour plot animations back into VERDI
-- [ ] Task 3.7: Fix a persistent bug in the VERDI code where if a legend is turned off, and a plot configuration is changed in any way, the legend turns back on
+     - [ ] Task 3.1: Connect each plot type to the new configuration panel to allow the user to configure titles, labels, and colors appropriate for each plot type
+     - [ ] Task 3.2: Expand configuration options to include formatting axis labels
+     - [ ] Task 3.3: Create a new default color palette for the Fast Tile Plot
+     - [ ] Task 3.4: Improve the manner in which plot type buttons are enabled/disabled based on types of loaded datasets
+     - [ ] Task 3.5: Add a user-configurable time delay factor when animating the 3D Contour Plot similar to that used in the Fast Tile Plot
+     - [ ] Task 3.6: Eliminate these bugs and add the ability to save contour plot animations back into VERDI
+     - [ ] Task 3.7: Fix a persistent bug in the VERDI code where if a legend is turned off, and a plot configuration is changed in any way, the legend turns back on
 - [ ] Task 4: Add the ability to sum values through a vertical column
 - [ ] Task 5: Add the capability to VERDI to read BCON (boundary condition) files for the CMAQ model
 - [ ] Task 6: Add the ability to export a graphic product from VERDI as a jpg file by right-clicking on the graphic
