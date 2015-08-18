@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/CEMPD/VERDI/master/verdi_bootstrap/doc2/index-files/index-1.html
+<https://github.com/CEMPD/VERDI/blame/master/verdi_bootstrap/doc2/index-files/index-1.html>
