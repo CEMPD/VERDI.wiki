@@ -1,4 +1,4 @@
-Links to code that controls each of these components:
+Links to JavaDocs for code that controls each of these components:
 
 **Main Window** - look and feel is controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
