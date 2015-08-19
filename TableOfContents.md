@@ -1,6 +1,6 @@
 Links to code that controls each of these components:
 
-    Main Window - look and feel is controlled by the [plugin.xml](plugin.xml)
+    Main Window - look and feel is controlled by the [plugin.xml](./plugin.xml)
 
     Floating the Dataset, Formula, and Area Panes - 
 
