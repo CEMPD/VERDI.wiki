@@ -1,23 +1,16 @@
 Links to JavaDocs for code that controls each of these components:
 
 **Main Window** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))<br>
-**File Menu Options**<br>
-*Open Project*<br>
-*Save Project*<br>
-*View Script Editor*<br>
+*File Menu Options*<br>
+Open Project, Save Project, View Script Editor<br>
 **Plots Menu Options**<br>
-*Undock All Plots*<br>
-*Animate Tile Plots*<br>
+Undock All Plots, Animate Tile Plots<br>
 **Window Menu Options**<br>
-*Datasets*<br>
-*Areas*<br>
-*Formulas*<br>
-*Script Editor* (if View Script Editor has been activated)<br>
-*List of Plots* (if plots have been created)<br>
+Datasets, Areas, Formulas*<br>
+Script Editor (if View Script Editor has been activated)<br>
+List of Plots (if plots have been created)<br>
 **Help Menu Options**<br>
-*Search*<br>
-*VERDI Help Docs*<br>
-*About*<br>
+Search, VERDI Help Docs, About<br>
 
 **Datasets**<br>
 *Floating the Dataset, Formula, and Area Panes* - Floating Panes are controlled by the saf.core.ui.actions package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
@@ -29,6 +22,7 @@ Links to JavaDocs for code that controls each of these components:
 *Adding Additional Remote Hosts*<br>
 **Variables List**<br>
 *Double click to add the variable as a formula*<br>
+
 **Time Steps** are controlled by the ([TimePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/TimePanel.html))<br>
 *Use Time Range, Min, Max*<br>
 
@@ -69,13 +63,13 @@ Links to JavaDocs for code that controls each of these components:
 *Export Areal Plot Data to Shapefiles*<br>
 *Vertical Cross Section Plot*<br>
 
-*Time Series Plot*<br>
+*Time Series Plot*([TimeSeriesPlotRequest](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/TimeSeriesPlotRequest.html))<br>
 
-*Time Series Bar Plot*<br>
+*Time Series Bar Plot*([TimeSeriesBarPlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/types/TimeSeriesBarPlot.html))<br>
 
-*Scatter Plot*<br>
+*Scatter Plot*([ScatterPlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/types/ScatterPlot.html))<br>
 
-*Contour Plot*<br>
+*Contour Plot*([ContourPlot3D](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/types/Contour3D.html))<br>
 
 **Plot Menu Bar**<br>
 *File Menu*<br>
