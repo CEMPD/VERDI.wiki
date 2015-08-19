@@ -1,8 +1,8 @@
 *Excerpts from the TOC of the User’s Manual for VERDI 1.5
 
-Main Window - look and feel is controlled by the plugin.xml
+    Main Window - look and feel is controlled by the plugin.xml
 
-Floating the Dataset, Formula, and Area Panes - 
+        Floating the Dataset, Formula, and Area Panes - 
 
 Navigating VERDI’s Main Menu Options
 
