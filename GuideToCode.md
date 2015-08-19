@@ -1,62 +1,49 @@
 Links to JavaDocs for code that controls each of these components:
 
-**Main Window** - look and feel is controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
-
-*Floating the Dataset, Formula, and Area Panes* - ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))
-
-**Main Menu Options**
-
+**Main Window** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))<br>
 **File Menu Options**<br>
 *Open Project*<br>
 *Save Project*<br>
 *View Script Editor*<br>
-
 **Plots Menu Options**<br>
 *Undock All Plots*<br>
 *Animate Tile Plots*<br>
-
 **Window Menu Options**<br>
 *Datasets*<br>
 *Areas*<br>
 *Formulas*<br>
 *Script Editor* (if View Script Editor has been activated)<br>
 *List of Plots* (if plots have been created)<br>
-
 **Help Menu Options**<br>
 *Search*<br>
 *VERDI Help Docs*<br>
 *About*<br>
 
-**Working with Gridded Datasets**<br>
-*Gridded Input File Formats*<br>
-*Model Formats*<br>
-
-**Observational Data Formats**<br>
-
 **Datasets**<br>
+*Floating the Dataset, Formula, and Area Panes* - Floating Panes are controlled by the saf.core.ui.actions package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
+
+**Dataset and Variable Panels** are controlled by the ([DataSetPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DataSetPanel.html))<br>
 *Adding and Removing a Dataset from a Local File System*<br>
 *Adding and Removing a Dataset from a Remote File System*<br>
 *Remote File Browser*<br>
 *Adding Additional Remote Hosts*<br>
-
 **Variables List**<br>
 *Double click to add the variable as a formula*<br>
-
-**Time Steps**<br>
+**Time Steps** are controlled by the ([TimePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/TimePanel.html))<br>
 *Use Time Range, Min, Max*<br>
 
-**Layers Panels**<br>
+**Layers Panels**([LayerPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/LayerPanel.html))<br>
 *Use Layer Range, Min, Max*<br>
 
-**Domain Panel**<br>
+**Domain Panel** ([DomainPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DomainPanel.html))<br>
 *Edit Metadata*<br>
 
-**Working with Formulas**<br>
+**Working with Formulas**([FormulaPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/AddFormulaPanel.html))<br>
 *Adding and Removing a Formula*<br>
 *Selecting a Formula for Plotting*<br>
 *Saving Formulas*<br>
 
-**Working with Area Files**<br>
+**Working with Area Files**([AreaFilePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/area/AreaFilePanel.html))<br>
 *Area File Formats*<br>
 *Adding and Removing an Area File*<br>
 *Areas List*<br>
