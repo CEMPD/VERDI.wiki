@@ -1,0 +1,143 @@
+Links to code that controls each of these components:
+
+**Main Window** - look and feel is controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
+
+*Floating the Dataset, Formula, and Area Panes* - ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))
+
+**Main Menu Options**
+
+**File Menu Options**<br>
+*Open Project*<br>
+*Save Project*<br>
+*View Script Editor*<br>
+
+**Plots Menu Options**<br>
+*Undock All Plots*<br>
+*Animate Tile Plots*<br>
+
+**Window Menu Options**<br>
+*Datasets*<br>
+*Areas*<br>
+*Formulas*<br>
+*Script Editor* (if View Script Editor has been activated)<br>
+*List of Plots* (if plots have been created)<br>
+
+**Help Menu Options**<br>
+*Search*<br>
+*VERDI Help Docs*<br>
+*About*<br>
+
+**Working with Gridded Datasets**<br>
+*Gridded Input File Formats*<br>
+*Model Formats*<br>
+
+**Observational Data Formats**<br>
+
+**Datasets**<br>
+*Adding and Removing a Dataset from a Local File System*<br>
+*Adding and Removing a Dataset from a Remote File System*<br>
+*Remote File Browser*<br>
+*Adding Additional Remote Hosts*<br>
+
+**Variables List**<br>
+*Double click to add the variable as a formula*<br>
+
+**Time Steps**<br>
+*Use Time Range, Min, Max*<br>
+
+**Layers Panels**<br>
+*Use Layer Range, Min, Max*<br>
+
+**Domain Panel**<br>
+*Edit Metadata*<br>
+
+**Working with Formulas**<br>
+*Adding and Removing a Formula*<br>
+*Selecting a Formula for Plotting*<br>
+*Saving Formulas*<br>
+
+**Working with Area Files**<br>
+*Area File Formats*<br>
+*Adding and Removing an Area File*<br>
+*Areas List*<br>
+
+**Areal Interpolation**<br>
+
+**Subsetting Spatial and Temporal Data**<br>
+*Specify Time Step Range*<br>
+*Specify Layer Range<br>
+*Specify Domain Range<br>
+
+**Creating Plots**<br>
+
+**Fast Tile Plot**<br>
+*Time Selection and Animation Controls*<br>
+*Layer Selection*<br>
+*Grid Cell Time Aggregate Statistics*<br>
+
+**Areal Interpolation Plot**<br>
+*Options Menu*<br>
+*Areal Values for Polygon Segment*<br>
+*View and Export Areal Plot Data in Spreadsheet Format<br>
+*Export Areal Plot Data to Shapefiles*<br>
+*Vertical Cross Section Plot*<br>
+
+*Time Series Plot*<br>
+
+*Time Series Bar Plot*<br>
+
+*Scatter Plot*<br>
+
+*Contour Plot*<br>
+
+**Plot Menu Bar**<br>
+*File Menu*<br>
+*Configure Menu*<br>
+*Configure Plot*<br>
+*Save Configuration*<br>
+*Load Configuration*<br>
+
+**Controls Menu**<br>
+*Zoom*<br>
+*Probe*<br>
+*Probe at a Single Point*<br>
+*Probing a Domain Region of Data*<br>
+*Set Row and Column Ranges*<br>
+*Show Grid Lines*<br>
+*Show Latitude and Longitude*<br>
+
+**Plot Menu Options**<br>
+*Time Series Plots*<br>
+*Animate Plots*<br>
+*Add Overlays*<br>
+*Observational Data Overlays*<br>
+*Vector Overlays*<br>
+
+**GIS Layers**<br>
+*Add Map Layers*<br>
+*Configure GIS Layers*<br>
+
+**Supported Grid and Coordinate Systems  (Map Projections)**<br>
+
+**I/O API-formatted Data**<br>
+**CAMx Gridded Data**<br>
+
+**I/O API Utilities, Data Conversion Programs,  and Libraries**<br>
+
+
+**Mathematical Functions**<br>
+*Unary Functions*<br>
+*Binary Operators*<br>
+*Boolean Operators*<br>
+
+**VERDI Batch Script Editor**<br>
+
+**Specify hour/time step formula in batch script mode**<br>
+
+**Mathematical function capability in batch script mode**<br>
+
+**Areal Interpolation Calculations**<br>
+
+**I/O Service Provider (IOSP) Interface for CAMx:Incorporating the IOSP into netcdf-java Library**<br>
+
+
