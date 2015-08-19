@@ -1,3 +1,3 @@
 Under verdi_core are several files that control the look and feel of the VERDI gui interface.
-Please click on each link to learn more about them.
-[plugin.xml](plugin.xml)
+Please click on each link to learn more about them.<br>
+[plugin.xml](plugin.xml)<br>
