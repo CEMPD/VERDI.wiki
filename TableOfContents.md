@@ -2,11 +2,11 @@ Links to code that controls each of these components:
 
 Main Window - look and feel is controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
-Floating the Dataset, Formula, and Area Panes - ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html)
+Floating the Dataset, Formula, and Area Panes - ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))
 
-    * Navigating VERDI’s Main Menu Options
+Navigating VERDI’s Main Menu Options
 
-    File Menu Options
+File Menu Options
          Open Project
          Save Project
          View Script Editor
