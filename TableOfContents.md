@@ -2,18 +2,18 @@
 
     Main Window - look and feel is controlled by the plugin.xml
 
-        Floating the Dataset, Formula, and Area Panes - 
+    Floating the Dataset, Formula, and Area Panes - 
 
-Navigating VERDI’s Main Menu Options
+*Navigating VERDI’s Main Menu Options
 
-File Menu Options
- Open Project
- Save Project
- View Script Editor
+    File Menu Options
+         Open Project
+         Save Project
+         View Script Editor
 
-Plots Menu Options
- Undock All Plots
- Animate Tile Plots
+    Plots Menu Options
+         Undock All Plots
+         Animate Tile Plots
 
 Window Menu Options
  Datasets
