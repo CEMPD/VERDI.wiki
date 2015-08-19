@@ -55,14 +55,14 @@ Links to JavaDocs for code that controls each of these components:
 *Specify Layer Range<br>
 *Specify Domain Range<br>
 
-**Creating Plots**<br>
+**Creating Plots**([PlotFactory](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/PlotFactory.html))<br>
 
-**Fast Tile Plot**<br>
+**Fast Tile Plot**([FastTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastTilePlot.html))<br>
 *Time Selection and Animation Controls*<br>
 *Layer Selection*<br>
 *Grid Cell Time Aggregate Statistics*<br>
 
-**Areal Interpolation Plot**<br>
+**Areal Interpolation Plot**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
 *Options Menu*<br>
 *Areal Values for Polygon Segment*<br>
 *View and Export Areal Plot Data in Spreadsheet Format<br>
