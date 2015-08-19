@@ -1,6 +1,6 @@
 plugin.xml
 This plugin file in addition to loading 3rd party code it also contains the image icons and other items displayed when VERDI first starts up.
-For example the following snippet of code indicates that there is a File, Plots and Help Menu Option at the top of VERDI.  Additional menu-bars can be added using the code in [VerdiAppConfigurator.java](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/index.html?overview-summary.html).
+For example the following snippet of code indicates that there is a File, Plots and Help Menu Option at the top of VERDI.  Additional menu-bars can be added using the code in [VerdiAppConfigurator.java](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/core/VerdiAppConfigurator.html).
 
 	<extension plugin-id="saf.core.ui" point-id="ui.Menus" id="anl.verdi.core.menus">
 		<parameter id="menuSpec">
