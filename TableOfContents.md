@@ -1,4 +1,4 @@
-Excerpts from the TOC of the User’s Manual for VERDI 1.5
+*Excerpts from the TOC of the User’s Manual for VERDI 1.5
 
 Main Window - look and feel is controlled by the plugin.xml
 
