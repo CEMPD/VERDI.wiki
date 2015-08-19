@@ -1,6 +1,6 @@
 Links to code that controls each of these components:
 
-    * Main Window - look and feel is controlled by the 
+Main Window - look and feel is controlled by the <br>
 ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
     * Floating the Dataset, Formula, and Area Panes - 
 
