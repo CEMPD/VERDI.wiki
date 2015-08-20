@@ -1,4 +1,4 @@
-Directory Structure for verdi_core/src/anl/verdi/plot/
+    Directory Structure for verdi_core/src/anl/verdi/plot/
            `-- plot
               `--anim
               `--color
@@ -18,40 +18,98 @@ Directory Structure for verdi_core/src/anl/verdi/plot/
               `--jfree
               `--probe
               `--types
+                        |-- AbstractPlot.java
+                        |-- AbstractTilePlot.java
+                        |-- AxisNumberFormatter.java
+                        |-- Contour3D.java
+                        |-- JChartTitlesLabels.java
+                        |-- LegendAxis.java
+                        |-- LinePlot.java
+                        |-- PlotType.java
+                        |-- ScatterPlot.java
+                        |-- TilePlot.java
+                        |-- TilePlotConfigurationIO.java
+                        |-- TimeAnimatablePlot.java
+                        |-- TimeSeriesBarPlot.java
+                        |-- VectorPlot.java
+                        |-- VerticalCrossSectionPlot.java
               `--util
 
-Files under anl/verdi/util
-AliasGenerator.java		DoubleFunction.java		Tools.java			VerdiFileNameFilter.java
-ArrayFactory.java		FocusClickFix.java		UnsupportedUnitException.java	VersionInfo.java
-BinaryDoubleFunction.java	FormulaArray.java		Utilities.java			WriteVersionInfo.java
-CompatibilityChecker.java	ObsTimeChecker.java		VUnits.java
-DateRange.java			Save2Ascii.java			VectorOverlayTimeChecker.java
+    Files under verdi_core/src/anl/verdi/util
+    |--  AliasGenerator.java		
+    |--  DoubleFunction.java		
+    |--  Tools.java			    
+    |--  VerdiFileNameFilter.java
+    |--  ArrayFactory.java		
+    |--  FocusClickFix.java		
+    |--  UnsupportedUnitException.java	
+    |--  VersionInfo.java
+    |--  BinaryDoubleFunction.java	
+    |--  FormulaArray.java		
+    |--  Utilities.java			
+    |--  WriteVersionInfo.java
+    |--  CompatibilityChecker.java	
+    |--  ObsTimeChecker.java		
+    |--  VUnits.java
+    |--  DateRange.java			
+    |--  Save2Ascii.java			
+    |--  VectorOverlayTimeChecker.java
 
-Files under anl/verdi/gui
-AboutDialog.java		DomainPanel.java		FormulasPanel.java		OKWindow.java
-AbstractListElement.java	ExtendedDialog.java		GridNodeListener.java		PGridNode.java
-AddFormulaPanel.java		ExtendedOptionPane.java		HelpDialog.java			RowHeader.java
-DataSetPanel.java		FormulaEditor.java		HelpWindowWithContents.java	RowHeaderModel.java
-DatasetListElement.java		FormulaElementCreator.java	LayerPanel.java			ScriptPanel.java
-DatasetListModel.java		FormulaListElement.java		ModelFileCard.java		TimePanel.java
-DatasetModelListener.java	FormulaListModel.java		OKCancelWindow.java		VerdiListPanel.java
+    Files under verdi_core/src/anl/verdi/gui
+    |--  AboutDialog.java		
+    |--  DomainPanel.java		
+    |-- FormulasPanel.java		
+    |-- OKWindow.java
+    |-- AbstractListElement.java	
+    |-- ExtendedDialog.java		
+    |-- GridNodeListener.java		
+    |-- PGridNode.java
+    |-- AddFormulaPanel.java		
+    |-- ExtendedOptionPane.java		
+    |-- HelpDialog.java			
+    |-- RowHeader.java
+    |-- DataSetPanel.java		
+    |-- FormulaEditor.java		
+    |-- HelpWindowWithContents.java	
+    |-- RowHeaderModel.java
+    |-- DatasetListElement.java		
+    |-- FormulaElementCreator.java	
+    |-- LayerPanel.java			
+    |-- ScriptPanel.java
+    |-- DatasetListModel.java		
+    |-- FormulaListElement.java		
+    |-- ModelFileCard.java		
+    |-- TimePanel.java
+    |-- DatasetModelListener.java	
+    |-- FormulaListModel.java		
+    |-- OKCancelWindow.java		
+    |-- VerdiListPanel.java
 
 
 
 
 Links to JavaDocs for code that controls each of these components within VERDI:
 
-**Main Window** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))<br>
-*File Menu Options*<br>
-Open Project, Save Project, View Script Editor<br>
-**Plots Menu Options**<br>
-Undock All Plots, Animate Tile Plots<br>
-**Window Menu Options**<br>
-Datasets, Areas, Formulas*<br>
-Script Editor (if View Script Editor has been activated)<br>
-List of Plots (if plots have been created)<br>
-**Help Menu Options**<br>
-Search, VERDI Help Docs, About<br>
+**Main Window** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
+
+     File Menu Options
+       `-- Open Project
+       `-- Save Project
+       `-- View Script Editor
+       `-- Exit
+     Plots Menu Options
+        `-- Undock all plots
+        `-- Animate Tile Plots
+     Window Menu Options
+        `-- Datasets
+        `-- Areas
+        `-- Formulas
+        `-- Script Editor (if View Script Editor has been activated)
+        `--  List of Plots (if plots have been created)
+     Help Menu Options
+        `--Search
+        `--VERDI Help Docs
+        `--About
 
 **Datasets**<br>
 *Floating the Dataset, Formula, and Area Panes* - Floating Panes are controlled by the saf.core.ui.actions package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
