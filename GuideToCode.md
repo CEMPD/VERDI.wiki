@@ -77,7 +77,7 @@ Plot Menu Bar options all called from: anl.verdi.plot.gui.FastTilePlot.getMenuBa
 **Configure Plot**<br>from anl.verdi.plot.gui.FastTilePlot.editChartProperties()<br>
 or from other plots it is from anl.verdi.plot.types.AbstractPlot.VerdiChartPanel.doEditChartProperties()<br>
 *Titles*([ChartTitlesPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/ChartTitlesPanel.html))<br>
-**Color Map**([Color](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/color/package-summary.html))<br>
+**Color Map**([Color Package](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/color/package-summary.html))<br>
 Still not sure what causes the Fast Tile Plot to create the Color Map tab, while the other plots omit this.<br>
 Here is a java tutorial on how to create a tabbed pane.<br>
 **Labels**
