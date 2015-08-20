@@ -69,19 +69,22 @@ Search, VERDI Help Docs, About<br>
 **Plot Menu Bar**([PlotUtil](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/package-summary.html))<br>
 Plot Menu Bar options all called from: anl.verdi.plot.gui.FastTilePlot.getMenuBar()<br>
 *File Menu*<br>
-       *Print*([PlotPrintAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotPrintAction.html))
-       *Export as image*([PlotExporterAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotExporterAction.html))
+*Print*([PlotPrintAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotPrintAction.html))<br>
+*Export as image*([PlotExporterAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotExporterAction.html))<br>
 
 *Configure Menu*<br>
 
-       *Configure Plot*<br>
-        from anl.verdi.plot.gui.FastTilePlot.editChartProperties()<br>
+**Configure Plot**<br>from anl.verdi.plot.gui.FastTilePlot.editChartProperties()<br>
 or from other plots it is from anl.verdi.plot.types.AbstractPlot.VerdiChartPanel.doEditChartProperties()<br>
+*Titles*([ChartTitlesPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/ChartTitlesPanel.html))<br>
+**Color Map**([Color](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/color/package-summary.html))<br>
 Still not sure what causes the Fast Tile Plot to create the Color Map tab, while the other plots omit this.<br>
 Here is a java tutorial on how to create a tabbed pane.<br>
+**Labels**
+**Other**
 ([tabbedpane](http://docs.oracle.com/javase/tutorial/uiswing/components/tabbedpane.html))<br>
-       *Save Configuration*<br>
-       *Load Configuration*<br>
+*Save Configuration*<br>
+*Load Configuration*<br>
 
 **Controls Menu**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
 *Zoom*<br>
