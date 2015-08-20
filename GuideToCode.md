@@ -39,7 +39,7 @@ Search, VERDI Help Docs, About<br>
 
 **Working with Area Files**([AreaFilePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/area/AreaFilePanel.html))<br>
 *Area File Formats*<br>
-*Adding and Removing an Area File*<br>
+*Adding and Removing an Area File*<br> under: anl.verdi.core.VerdiApplication.loadAreaFile(File[])<br>
 *Areas List*<br>
 
 **Areal Interpolation**<br>
@@ -76,12 +76,13 @@ Search, VERDI Help Docs, About<br>
        *Save Configuration*<br>
        *Load Configuration*<br>
 
-**Controls Menu**<br>
+**Controls Menu**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
 *Zoom*<br>
 *Probe*<br>
 *Probe at a Single Point*<br>
 *Probing a Domain Region of Data*<br>
-*Set Row and Column Ranges*<br> anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()
+*Set Row and Column Ranges*<br> 
+anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()<br>
 *Show Grid Lines*<br>
 *Show Latitude and Longitude*<br>
 
@@ -89,7 +90,7 @@ Search, VERDI Help Docs, About<br>
 *Time Series Plots*<br>
 *Animate Plots*<br>
 *Add Overlays*<br>
-*Observational Data Overlays*<br>
+*Observational Data Overlays*<br>https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/core/VerdiApplication.html
 *Vector Overlays*<br>
 
 **GIS Layers**<br>
