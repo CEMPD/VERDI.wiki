@@ -44,11 +44,6 @@ Search, VERDI Help Docs, About<br>
 
 **Areal Interpolation**<br>
 
-**Subsetting Spatial and Temporal Data**<br>
-*Specify Time Step Range*<br>
-*Specify Layer Range<br>
-*Specify Domain Range<br>
-
 **Creating Plots**([PlotFactory](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/PlotFactory.html))<br>
 
 **Fast Tile Plot**([FastTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastTilePlot.html))<br>
@@ -71,19 +66,22 @@ Search, VERDI Help Docs, About<br>
 
 *Contour Plot*([ContourPlot3D](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/types/Contour3D.html))<br>
 
-**Plot Menu Bar**<br>
+**Plot Menu Bar**([PlotUtil](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/package-summary.html))<br>
 *File Menu*<br>
+       *Print*([PlotPrintAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotPrintAction.html))
+       *Export as image*([PlotExporterAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotExporterAction.html))
+
 *Configure Menu*<br>
-*Configure Plot*<br>
-*Save Configuration*<br>
-*Load Configuration*<br>
+       *Configure Plot*<br>
+       *Save Configuration*<br>
+       *Load Configuration*<br>
 
 **Controls Menu**<br>
 *Zoom*<br>
 *Probe*<br>
 *Probe at a Single Point*<br>
 *Probing a Domain Region of Data*<br>
-*Set Row and Column Ranges*<br>
+*Set Row and Column Ranges*<br> anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()
 *Show Grid Lines*<br>
 *Show Latitude and Longitude*<br>
 
