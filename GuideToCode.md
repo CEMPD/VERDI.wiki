@@ -39,7 +39,7 @@ Search, VERDI Help Docs, About<br>
 
 **Working with Area Files**([AreaFilePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/area/AreaFilePanel.html))<br>
 *Area File Formats*<br>
-*Adding and Removing an Area File*<br> under: anl.verdi.core.VerdiApplication.loadAreaFile(File[])<br>
+*Adding and Removing an Area File*<br> ([VerdiApplication](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/core/VerdiApplication.html)) under: anl.verdi.core.VerdiApplication.loadAreaFile(File[])<br>
 *Areas List*<br>
 
 **Areal Interpolation**<br>
