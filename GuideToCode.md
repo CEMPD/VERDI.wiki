@@ -67,6 +67,7 @@ Search, VERDI Help Docs, About<br>
 *Contour Plot*([ContourPlot3D](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/types/Contour3D.html))<br>
 
 **Plot Menu Bar**([PlotUtil](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/package-summary.html))<br>
+Plot Menu Bar options all called from: anl.verdi.plot.gui.FastTilePlot.getMenuBar()<br>
 *File Menu*<br>
        *Print*([PlotPrintAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotPrintAction.html))
        *Export as image*([PlotExporterAction](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/util/PlotExporterAction.html))
