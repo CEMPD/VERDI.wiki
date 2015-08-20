@@ -1,4 +1,4 @@
-Links to JavaDocs for code that controls each of these components:
+Links to JavaDocs for code that controls each of these components within VERDI:
 
 **Main Window** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))<br>
 *File Menu Options*<br>
