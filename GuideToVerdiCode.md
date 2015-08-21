@@ -111,7 +111,7 @@ Links to JavaDocs for code that controls each of these components within VERDI:
         `--VERDI Help Docs
         `--About
 
-**All Panes or Panels within VERDI can be resized, closed or externalized**<br>
+**All Panes within VERDI can be resized, closed or externalized**<br>
 using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
 
      Pane
@@ -120,22 +120,33 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
      --Maximize this view
      --Close this view
 
-**Dataset and Variable Panels** are controlled by the ([DataSetPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DataSetPanel.html))<br>
-*Adding and Removing a Dataset from a Local File System*<br>
-*Adding and Removing a Dataset from a Remote File System*<br>
-*Remote File Browser*<br>
-*Adding Additional Remote Hosts*<br>
-**Variables List**<br>
-*Double click to add the variable as a formula*<br>
+**Dataset Panel** is controlled by the ([DataSetPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DataSetPanel.html))<br>
+
+     Dataset Panel
+     --Add local dataset
+     --Remove local dataset
+     --Add remote dataset
+         -- Remote File Access
+     --Variables List
+        -- Action: Double click to add the variable as a formula
 
 **Time Steps** are controlled by the ([TimePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/TimePanel.html))<br>
-*Use Time Range, Min, Max*<br>
+
+     Time Steps Panel
+     --Use Time Range Checkbox
+       --Min Spinner
+       --Max Spinner
 
 **Layers Panels**([LayerPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/LayerPanel.html))<br>
-*Use Layer Range, Min, Max*<br>
+     Layers Panel
+     --Use Layer Range Checkbox
+        -- Min Spinner
+        -- Max Spinner
 
 **Domain Panel** ([DomainPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DomainPanel.html))<br>
-*Edit Metadata*<br>
+     Domain Panel
+     --Edit 
+     --Metadata textbox view
 
 **Working with Formulas**([FormulaPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/AddFormulaPanel.html))<br>
 *Adding and Removing a Formula*<br>
