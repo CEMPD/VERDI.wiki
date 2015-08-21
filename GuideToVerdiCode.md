@@ -1,6 +1,6 @@
 
 
-Links to JavaDocs for code that controls each of these components within VERDI:
+Description of VERDI and links to JavaDocs for code in VERDI:
 
 **Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
@@ -188,14 +188,15 @@ Here is a java tutorial on how to create a tabbed pane.<br>
 *Load Configuration*<br>
 
 **Controls Menu**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
-*Zoom*<br>
-*Probe*<br>
-*Probe at a Single Point*<br>
-*Probing a Domain Region of Data*<br>
-*Set Row and Column Ranges*<br> 
+     Controls
+       --Zoom
+       --Probe
+       --Probe at a Single Point
+       --Probing a Domain Region of Data
+       --Set Row and Column Ranges
+       --Show Grid Lines
+       --Show Latitude and Longitude
 anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()<br>
-*Show Grid Lines*<br>
-*Show Latitude and Longitude*<br>
 
 **Plot Menu Options**<br>
 *Time Series Plots*<br>
@@ -220,6 +221,8 @@ anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()<br>
 *Unary Functions*<br>
 *Binary Operators*<br>
 *Boolean Operators*<br>
+
+     VERDI Command Line Script Options
 
 **VERDI Batch Script Editor**<br>
 
