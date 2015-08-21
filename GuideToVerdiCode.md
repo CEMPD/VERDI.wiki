@@ -111,8 +111,11 @@ Links to JavaDocs for code that controls each of these components within VERDI:
         `--VERDI Help Docs
         `--About
 
-**Datasets**<br>
-*Floating the Dataset, Formula, and Area Panes* - Floating Panes are controlled by the saf.core.ui.actions package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
+**All Panes or Panels within VERDI can be resized, closed or externalized**<br>
+     --Floating or Externalizing Panes - Floating Panes are controlled by the saf.core.ui.actions package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
+     --Minimize this view
+     --Maximize this view
+     --Close this view
 
 **Dataset and Variable Panels** are controlled by the ([DataSetPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DataSetPanel.html))<br>
 *Adding and Removing a Dataset from a Local File System*<br>
