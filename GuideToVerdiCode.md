@@ -90,23 +90,23 @@
 
 Links to JavaDocs for code that controls each of these components within VERDI:
 
-**Main Window** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
+**Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
-     File Menu Options
+     File
        `-- Open Project
        `-- Save Project
        `-- View Script Editor
        `-- Exit
-     Plots Menu Options
+     Plots
         `-- Undock all plots
         `-- Animate Tile Plots
-     Window Menu Options
+     Window
         `-- Datasets
         `-- Areas
         `-- Formulas
         `-- Script Editor (if View Script Editor has been activated)
         `--  List of Plots (if plots have been created)
-     Help Menu Options
+     Help
         `--Search
         `--VERDI Help Docs
         `--About
