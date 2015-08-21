@@ -67,7 +67,7 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
      Formula Panel
      --Delete Formula
      --Text Box, Add
-     --See Selected Formula in upper right hand side of VERDI Plot Window
+     --Display Selected Formula in upper right hand side of VERDI Plot Window
 
 **Area Panel**([AreaFilePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/area/AreaFilePanel.html))<br>
      
