@@ -169,16 +169,39 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
 *Adding and Removing an Area File*<br> ([VerdiApplication](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/core/VerdiApplication.html)) under: anl.verdi.core.VerdiApplication.loadAreaFile(File[])<br>
 *Areas List*<br>
 
-**Areal Interpolation**<br>
-
 **Creating Plots**([PlotFactory](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/PlotFactory.html))<br>
 
 **Fast Tile Plot**([FastTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastTilePlot.html))<br>
-*Time Selection and Animation Controls*<br>
-*Layer Selection*<br>
-*Grid Cell Time Aggregate Statistics*<br>
+
+     Plot Menu Options
+     --File
+        --Print
+        --Export as Image
+     --Configure
+        --Configure Plot
+        --Load Configuration
+        --Save Configuration
+     --Controls
+        --Zoom
+        --Probe
+        --Set Row and Column Ranges
+        --Show Gridlines
+        --Show Lat/Lon
+
+
+     Fast Tile Plot
+     --Time Step Spinner
+     --Layer Spinner
+     --Stats Pull-down Menu for Grid Cell Time Aggregate Statistics
+     --Animation
+       --Move one timestep to left
+       --Move one timestep to right
+       --Play/Stop
+       --Text box to set animation delay in ms
 
 **Areal Interpolation Plot**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
+
+Areal Interpolation
 *Options Menu*<br>
 *Areal Values for Polygon Segment*<br>
 *View and Export Areal Plot Data in Spreadsheet Format<br>
