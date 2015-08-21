@@ -187,9 +187,19 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
         --Set Row and Column Ranges
         --Show Gridlines
         --Show Lat/Lon
+     --Plot
+        --Time Series of Probed Cells (Greyed out unless Probed Region is selected)
+        --Time Series Bar of Probed Cells (Greyed out unless Probe Region is selected)
+        --Time Series of Min Cells
+        --Time Series of Max Cells
+        --Animate Plot
+        --Add Overlay
+      --GIS Layers
+        --Add Map Layers
+        --Configure GIS Layers
+        --Set Current Maps as Plot Default (currently greyed out)
 
-
-     Fast Tile Plot
+     Plot GUI User Actions
      --Time Step Spinner
      --Layer Spinner
      --Stats Pull-down Menu for Grid Cell Time Aggregate Statistics
@@ -199,13 +209,35 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
        --Play/Stop
        --Text box to set animation delay in ms
 
+     Right Click Mouse Options
+       --Properties...
+       --Save Image As...
+       --Print...
+       --Zoom_In
+       --Zoom_Out
+       --Max_Zoom_Out
+
 **Areal Interpolation Plot**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
 
-Areal Interpolation
-*Options Menu*<br>
+     Areal Interpolation
+     (Same Plot Menu Options as Fast Tile Plot with the following additional Menu Option)
+     --Options
+       --Show Area Averages
+       --Show Area Totals
+       --Show Gridded Data
+       --Selected Areas
+       --All Areas
+
 *Areal Values for Polygon Segment*<br>
-*View and Export Areal Plot Data in Spreadsheet Format<br>
-*Export Areal Plot Data to Shapefiles*<br>
+
+     File
+     --Export as Image
+     --Export Areal Plot Data to Shapefiles
+     Right Click Action on Plot
+     --Area Information
+       --View Area Values for the Selected Formulas
+           --Safe as spreadsheet
+
 *Vertical Cross Section Plot*<br>
 
 *Time Series Plot*([TimeSeriesPlotRequest](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/TimeSeriesPlotRequest.html))<br>
