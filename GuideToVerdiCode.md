@@ -1,91 +1,3 @@
-    Directory Structure for verdi_core/src/anl/verdi/plot/
-           `-- plot
-              `--anim
-              `--color
-              `--config
-              `--data
-              `--gui
-                 |-- FastTilePlot.java 
-                 |-- ObsOverlayDialog.java
-                 |-- PlotFactory.java
-                 |-- ScatterPlotCreator.java
-                 |-- TimeSeriesPlotRequest.java
-                 |-- ( 46 different programs under this directory)
-                   `-- action
-                        |-- ArealInterpolation.java (calculates areas)
-                        |-- Contour3DPlot.java
-              `--io
-              `--jfree
-              `--probe
-              `--types
-                        |-- AbstractPlot.java
-                        |-- AbstractTilePlot.java
-                        |-- AxisNumberFormatter.java
-                        |-- Contour3D.java
-                        |-- JChartTitlesLabels.java
-                        |-- LegendAxis.java
-                        |-- LinePlot.java
-                        |-- PlotType.java
-                        |-- ScatterPlot.java
-                        |-- TilePlot.java
-                        |-- TilePlotConfigurationIO.java
-                        |-- TimeAnimatablePlot.java
-                        |-- TimeSeriesBarPlot.java
-                        |-- VectorPlot.java
-                        |-- VerticalCrossSectionPlot.java
-              `--util
-
-    Files under verdi_core/src/anl/verdi/util
-    |--  AliasGenerator.java		
-    |--  DoubleFunction.java		
-    |--  Tools.java			    
-    |--  VerdiFileNameFilter.java
-    |--  ArrayFactory.java		
-    |--  FocusClickFix.java		
-    |--  UnsupportedUnitException.java	
-    |--  VersionInfo.java
-    |--  BinaryDoubleFunction.java	
-    |--  FormulaArray.java		
-    |--  Utilities.java			
-    |--  WriteVersionInfo.java
-    |--  CompatibilityChecker.java	
-    |--  ObsTimeChecker.java		
-    |--  VUnits.java
-    |--  DateRange.java			
-    |--  Save2Ascii.java			
-    |--  VectorOverlayTimeChecker.java
-
-    Files under verdi_core/src/anl/verdi/gui
-    |--  AboutDialog.java		
-    |--  DomainPanel.java		
-    |-- FormulasPanel.java		
-    |-- OKWindow.java
-    |-- AbstractListElement.java	
-    |-- ExtendedDialog.java		
-    |-- GridNodeListener.java		
-    |-- PGridNode.java
-    |-- AddFormulaPanel.java		
-    |-- ExtendedOptionPane.java		
-    |-- HelpDialog.java			
-    |-- RowHeader.java
-    |-- DataSetPanel.java		
-    |-- FormulaEditor.java		
-    |-- HelpWindowWithContents.java	
-    |-- RowHeaderModel.java
-    |-- DatasetListElement.java		
-    |-- FormulaElementCreator.java	
-    |-- LayerPanel.java			
-    |-- ScriptPanel.java
-    |-- DatasetListModel.java		
-    |-- FormulaListElement.java		
-    |-- ModelFileCard.java		
-    |-- TimePanel.java
-    |-- DatasetModelListener.java	
-    |-- FormulaListModel.java		
-    |-- OKCancelWindow.java		
-    |-- VerdiListPanel.java
-
-
 
 
 Links to JavaDocs for code that controls each of these components within VERDI:
@@ -219,26 +131,33 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
 
 **Areal Interpolation Plot**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
 
-     Areal Interpolation
-     (Same Plot Menu Options as Fast Tile Plot with the following additional Menu Option)
+     Areal Values for Polygon Segment
+     File
+     (Same Pull Down Menu Option for File as Fast Tile Plot with this added:)
+     --Export Areal Plot Data to Shapefiles
+     (Same Plot Menu Options as Fast Tile Plot with this added:)
      --Options
        --Show Area Averages
        --Show Area Totals
        --Show Gridded Data
        --Selected Areas
        --All Areas
-
-*Areal Values for Polygon Segment*<br>
-
-     File
-     --Export as Image
-     --Export Areal Plot Data to Shapefiles
-     Right Click Action on Plot
-     --Area Information
-       --View Area Values for the Selected Formulas
-           --Safe as spreadsheet
+     (Same Right Click Options as Fast Tile Plot with this added:)
+     --Right Click Action on Plot
+        --Area Information
+           --View Area Values for the Selected Formulas
+              --Save as spreadsheet
 
 *Vertical Cross Section Plot*<br>
+
+     Vertical Cross Section Pop-up Menu
+     --Text Box Vertical Cross Section
+     --Select Cross Section
+       --Toggle on/off X-Axis Cross Section
+         --Select Column Spinner
+       --Toggle on/off Y-Axis Cross Section
+         --Select Row Spinner
+     --OK or Cancel Button
 
 *Time Series Plot*([TimeSeriesPlotRequest](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/TimeSeriesPlotRequest.html))<br>
 
@@ -311,5 +230,95 @@ anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()<br>
 **Areal Interpolation Calculations**<br>
 
 **I/O Service Provider (IOSP) Interface for CAMx:Incorporating the IOSP into netcdf-java Library**<br>
+
+    Directory Structure for verdi_core/src/anl/verdi/plot/
+           `-- plot
+              `--anim
+              `--color
+              `--config
+              `--data
+              `--gui
+                 |-- FastTilePlot.java 
+                 |-- ObsOverlayDialog.java
+                 |-- PlotFactory.java
+                 |-- ScatterPlotCreator.java
+                 |-- TimeSeriesPlotRequest.java
+                 |-- ( 46 different programs under this directory)
+                   `-- action
+                        |-- ArealInterpolation.java (calculates areas)
+                        |-- Contour3DPlot.java
+              `--io
+              `--jfree
+              `--probe
+              `--types
+                        |-- AbstractPlot.java
+                        |-- AbstractTilePlot.java
+                        |-- AxisNumberFormatter.java
+                        |-- Contour3D.java
+                        |-- JChartTitlesLabels.java
+                        |-- LegendAxis.java
+                        |-- LinePlot.java
+                        |-- PlotType.java
+                        |-- ScatterPlot.java
+                        |-- TilePlot.java
+                        |-- TilePlotConfigurationIO.java
+                        |-- TimeAnimatablePlot.java
+                        |-- TimeSeriesBarPlot.java
+                        |-- VectorPlot.java
+                        |-- VerticalCrossSectionPlot.java
+              `--util
+
+    Files under verdi_core/src/anl/verdi/util
+    |--  AliasGenerator.java		
+    |--  DoubleFunction.java		
+    |--  Tools.java			    
+    |--  VerdiFileNameFilter.java
+    |--  ArrayFactory.java		
+    |--  FocusClickFix.java		
+    |--  UnsupportedUnitException.java	
+    |--  VersionInfo.java
+    |--  BinaryDoubleFunction.java	
+    |--  FormulaArray.java		
+    |--  Utilities.java			
+    |--  WriteVersionInfo.java
+    |--  CompatibilityChecker.java	
+    |--  ObsTimeChecker.java		
+    |--  VUnits.java
+    |--  DateRange.java			
+    |--  Save2Ascii.java			
+    |--  VectorOverlayTimeChecker.java
+
+    Files under verdi_core/src/anl/verdi/gui
+    |--  AboutDialog.java		
+    |--  DomainPanel.java		
+    |-- FormulasPanel.java		
+    |-- OKWindow.java
+    |-- AbstractListElement.java	
+    |-- ExtendedDialog.java		
+    |-- GridNodeListener.java		
+    |-- PGridNode.java
+    |-- AddFormulaPanel.java		
+    |-- ExtendedOptionPane.java		
+    |-- HelpDialog.java			
+    |-- RowHeader.java
+    |-- DataSetPanel.java		
+    |-- FormulaEditor.java		
+    |-- HelpWindowWithContents.java	
+    |-- RowHeaderModel.java
+    |-- DatasetListElement.java		
+    |-- FormulaElementCreator.java	
+    |-- LayerPanel.java			
+    |-- ScriptPanel.java
+    |-- DatasetListModel.java		
+    |-- FormulaListElement.java		
+    |-- ModelFileCard.java		
+    |-- TimePanel.java
+    |-- DatasetModelListener.java	
+    |-- FormulaListModel.java		
+    |-- OKCancelWindow.java		
+    |-- VerdiListPanel.java
+
+
+
 
 
