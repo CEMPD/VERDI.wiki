@@ -85,7 +85,7 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
 
 **Fast Tile Plot**([FastTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastTilePlot.html))<br>
 
-     Plot Menu Options
+     Fast Tile Plot Menu Options
      --File
         --Print
         --Export as Image
