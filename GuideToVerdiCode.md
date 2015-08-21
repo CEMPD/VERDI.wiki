@@ -112,9 +112,11 @@ Links to JavaDocs for code that controls each of these components within VERDI:
         `--About
 
 **All Panes or Panels within VERDI can be resized, closed or externalized**<br>
+using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
+
      Pane
-     --Float or Externalize View - Floating Panes are controlled by the saf.core.ui.actions package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/verdi_saf_ui/doc/saf/core/ui/actions/package-summary.html))<br>
      --Minimize this view
+     --Float or Externalize View 
      --Maximize this view
      --Close this view
 
