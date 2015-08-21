@@ -138,23 +138,34 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
        --Max Spinner
 
 **Layers Panels**([LayerPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/LayerPanel.html))<br>
+     
      Layers Panel
      --Use Layer Range Checkbox
         -- Min Spinner
         -- Max Spinner
 
 **Domain Panel** ([DomainPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/DomainPanel.html))<br>
+     
      Domain Panel
      --Edit 
      --Metadata textbox view
 
-**Working with Formulas**([FormulaPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/AddFormulaPanel.html))<br>
-*Adding and Removing a Formula*<br>
-*Selecting a Formula for Plotting*<br>
-*Saving Formulas*<br>
+**Formulas Panel**([FormulaPanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/gui/AddFormulaPanel.html))<br>
 
-**Working with Area Files**([AreaFilePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/area/AreaFilePanel.html))<br>
-*Area File Formats*<br>
+     Formula Panel
+     --Delete Formula
+     --Text Box, Add
+     --See Selected Formula in upper right hand side of VERDI Plot Window
+
+**Area Panel**([AreaFilePanel](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/area/AreaFilePanel.html))<br>
+     
+     Areas
+     --Add Area File
+        --Open Area File: File
+            --Open Area File: Coordinates
+                --Please select the name field
+     --Delete Area File (note this doesn't seem to work)
+
 *Adding and Removing an Area File*<br> ([VerdiApplication](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/core/VerdiApplication.html)) under: anl.verdi.core.VerdiApplication.loadAreaFile(File[])<br>
 *Areas List*<br>
 
