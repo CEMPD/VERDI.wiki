@@ -1,1 +1,1 @@
-[VERDI Code Tips](verdi_core)
+[Guide to VERDI Code](GuideToVerdiCode)
