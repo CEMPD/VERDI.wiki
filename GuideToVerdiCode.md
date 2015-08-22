@@ -223,6 +223,10 @@ anl.verdi.plot.gui.FastTilePlot.DataRangeDialog.createMiddlePanel()<br>
 *Boolean Operators*<br>
 
      VERDI Command Line Script Options
+     --Look at the Java Strings API
+
+([Strings Datatype]http://introcs.cs.princeton.edu/java/31datatype/)
+
 
 **VERDI Batch Script Editor**<br>
 
