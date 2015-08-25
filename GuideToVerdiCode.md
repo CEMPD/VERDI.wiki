@@ -139,7 +139,7 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
      (Same Plot Menu Options as Fast Tile Plot with this added:)
      --Options
        --Show Area Averages
-       --Show Area Totals
+       --Show Area Totals (Clip between the grid and geographic boundaries, clip between two shapefiles (polygon shapefile and geographic boundary shapefile)
        --Show Gridded Data
        --Selected Areas
        --All Areas
