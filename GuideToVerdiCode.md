@@ -132,6 +132,7 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
 **Areal Interpolation Plot**([FastAreaTilePlot](https://rawgit.com/CEMPD/VERDI/master/verdi_core/doc/anl/verdi/plot/gui/FastAreaTilePlot.html))<br>
 
      Areal Values for Polygon Segment
+     (Fixing Georeferencing capabilities in VERDI by upgrading to using GeoTools.)
      File
      (Same Pull Down Menu Option for File as Fast Tile Plot with this added:)
      --Export Areal Plot Data to Shapefiles
