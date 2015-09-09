@@ -48,3 +48,5 @@ Branches of https://github.com/CEMPD/VERDI.git
 master
 verdi_1.6
 verdi_1.6_v1
+
+Import projects from folder (option selected by default was *Detect and configure nested projects under the given location) - Then clicked finish
