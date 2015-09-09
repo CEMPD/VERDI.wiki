@@ -15,6 +15,11 @@ In eclipse, used the Help> Install New Software >  <br>
 Available Software <br>
 Work with: <br>
 http://download.eclipse.org/egit/updates <br>
+
+Installed git using <br>
+sudo apt-get install git <br>
+git --version <br>
+git version 1.9.1 <br>
 Select all packages
 Eclipse will need to restart (note you may need to reinstall the egit software for each user) <br>
 
