@@ -18,6 +18,7 @@ http://download.eclipse.org/egit/updates <br>
 
 
 
+
 Installed git using <br>
 sudo apt-get install git <br>
 git --version <br>
@@ -58,3 +59,7 @@ Then used Import Existing Eclipse Projects from the top Working Directory Level
 
 For help on using Egit:
 http://www.vogella.com/tutorials/EclipseGit/article.html
+
+Clone the repository and then create a new branch:
+
+https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
