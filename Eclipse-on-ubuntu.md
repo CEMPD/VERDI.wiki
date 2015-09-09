@@ -16,6 +16,18 @@ Available Software <br>
 Work with: <br>
 http://download.eclipse.org/egit/updates <br>
 
+Source Git Repository
+Enter the location of the source repository
+URL: https://github.com/CEMPD/VERDI.git
+Host: github.com
+Repository Path: /CEMPD/VERDI.git
+Need username and password
+
+Branches of https://github.com/CEMPD/VERDI.git
+master
+verdi_1.6
+verdi_1.6_v1
+
 Installed git using <br>
 sudo apt-get install git <br>
 git --version <br>
