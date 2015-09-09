@@ -16,6 +16,13 @@ Available Software <br>
 Work with: <br>
 http://download.eclipse.org/egit/updates <br>
 
+Local Desitination:
+Configure the local storage location for VERDI
+/home/lizadams/git/VERDI
+Initial branch: master
+Configureation: Remote name: origin
+(Note I didn't check the box for Clone submodules..)
+
 Source Git Repository
 Enter the location of the source repository
 URL: https://github.com/CEMPD/VERDI.git
