@@ -55,3 +55,6 @@ The finish button didn't seem to work, but I could see that git had obtained the
 /home/lizadams/git/VERDI
 I then went to Eclipse>File>Import>Git>Projects from Git> Existing Local Repository
 Then used Import Existing Eclipse Projects from the top Working Directory Level
+
+For help on using Egit:
+http://www.vogella.com/tutorials/EclipseGit/article.html
