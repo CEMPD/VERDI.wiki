@@ -1,4 +1,6 @@
 To Do List for VERDI 1.6 Release:
+This list should roughly match the list on Google sheets:<br>
+https://docs.google.com/spreadsheets/d/17mf6OLvdYUtOA7FgLiy-C73AI4fCc39-M8NRzcRszPY/edit#gid=0 <br>
 
 - [ ] Task 2: Correct and implement VERDI's ability to work with Shapefiles
      - [x] Task 2.1: Completed “vector sampling increment” for vectors on Fast Tile Plot so user can specify every 3rd vector, every 10th vector, etc. to display on the Fast Tile Plot
