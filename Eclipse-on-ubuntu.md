@@ -50,3 +50,8 @@ verdi_1.6
 verdi_1.6_v1
 
 Import projects from folder (option selected by default was *Detect and configure nested projects under the given location) - Then clicked finish
+
+The finish button didn't seem to work, but I could see that git had obtained the VERDI code and placed it under:
+/home/lizadams/git/VERDI
+I then went to Eclipse>File>Import>Git>Projects from Git> Existing Local Repository
+Then used Import Existing Eclipse Projects from the top Working Directory Level
