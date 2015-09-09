@@ -16,6 +16,20 @@ Available Software <br>
 Work with: <br>
 http://download.eclipse.org/egit/updates <br>
 
+
+
+Installed git using <br>
+sudo apt-get install git <br>
+git --version <br>
+git version 1.9.1 <br>
+Select all packages
+Eclipse will need to restart (note you may need to reinstall the egit software for each user) <br>
+
+Once egit is installed you should see Git as a pull-down option under the <br>
+File> Import> Choose Import Source <br>
+
+The Egit user's guide is: https://wiki.eclipse.org/EGit/User_Guide#Getting_Started <br>
+
 Local Desitination:
 Configure the local storage location for VERDI
 /home/lizadams/git/VERDI
@@ -34,15 +48,3 @@ Branches of https://github.com/CEMPD/VERDI.git
 master
 verdi_1.6
 verdi_1.6_v1
-
-Installed git using <br>
-sudo apt-get install git <br>
-git --version <br>
-git version 1.9.1 <br>
-Select all packages
-Eclipse will need to restart (note you may need to reinstall the egit software for each user) <br>
-
-Once egit is installed you should see Git as a pull-down option under the <br>
-File> Import> Choose Import Source <br>
-
-The Egit user's guide is: https://wiki.eclipse.org/EGit/User_Guide#Getting_Started <br>
