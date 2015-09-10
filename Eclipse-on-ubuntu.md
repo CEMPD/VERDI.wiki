@@ -58,16 +58,17 @@ I then went to Eclipse>File>Import>Git>Projects from Git> Existing Local Reposit
 Then used Import Existing Eclipse Projects from the top Working Directory Level<br>
 The VERDI application was downloaded from CMAS Center and is located under the <br>
 /home/lizadams/apps/VERDI_1.5 directory<br>
-The eclipse working directory for VERDI is under /home/lizadams/git/VERDI
-To switch between branches, use
+The eclipse working directory for VERDI is under /home/lizadams/git/VERDI<br>
+To switch between branches, use<br>
 
-git checkout Shapefiles | to change to the Shapefiles branch
-git checkout master     | to change to the master branch
-When using ant to build a version to run outside of eclipse, it will build the code under /home/lizadams/VERDI_1.6 and put the tar.gz file under /home/lizadams/verdi_install
+git checkout Shapefiles | to change to the Shapefiles branch<br>
+git checkout master     | to change to the master branch<br>
+When using ant to build a version to run outside of eclipse, it will build the code under /home/lizadams/VERDI_1.6 <br>
+and put the tar.gz file under /home/lizadams/verdi_install<br>
 
-For help on using Egit:
-http://www.vogella.com/tutorials/EclipseGit/article.html
+For help on using Egit:<br>
+http://www.vogella.com/tutorials/EclipseGit/article.html<br>
 
-Clone the repository and then create a new branch:
+Clone the repository and then create a new branch:<br>
 
 https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
