@@ -8,6 +8,9 @@ http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 VERDI uses netcdf-java for the file I/O<br>
 http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
 
+VERDI uses log4j for logging error messages<br>
+https://github.com/CEMPD/VERDI/wiki/Error-or-Debugging-messages-in-VERDI<br>
+
 
 **Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
