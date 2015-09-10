@@ -34,28 +34,36 @@ The Egit user's guide is: https://wiki.eclipse.org/EGit/User_Guide#Getting_Start
 Local Desitination:
 Configure the local storage location for VERDI
 /home/lizadams/git/VERDI
-Initial branch: master
-Configureation: Remote name: origin
+Initial branch: master<br>
+Configuration: Remote name: origin<br>
 (Note I didn't check the box for Clone submodules..)
 
-Source Git Repository
-Enter the location of the source repository
-URL: https://github.com/CEMPD/VERDI.git
-Host: github.com
-Repository Path: /CEMPD/VERDI.git
-Need username and password
+Source Git Repository<br>
+Enter the location of the source repository<br>
+URL: https://github.com/CEMPD/VERDI.git<br>
+Host: github.com<br>
+Repository Path: /CEMPD/VERDI.git<br>
+Need username and password<br>
 
-Branches of https://github.com/CEMPD/VERDI.git
-master
-verdi_1.6
-verdi_1.6_v1
+Branches of https://github.com/CEMPD/VERDI.git<br>
+master<br>
+verdi_1.6<br>
+verdi_1.6_v1<br>
 
-Import projects from folder (option selected by default was *Detect and configure nested projects under the given location) - Then clicked finish
+Import projects from folder (option selected by default was *Detect and configure nested projects under the given location) - Then clicked finish<br>
 
-The finish button didn't seem to work, but I could see that git had obtained the VERDI code and placed it under:
-/home/lizadams/git/VERDI
-I then went to Eclipse>File>Import>Git>Projects from Git> Existing Local Repository
-Then used Import Existing Eclipse Projects from the top Working Directory Level
+The finish button didn't seem to work, but I could see that git had obtained the VERDI code and placed it under:<br>
+/home/lizadams/git/VERDI<br>
+I then went to Eclipse>File>Import>Git>Projects from Git> Existing Local Repository<br>
+Then used Import Existing Eclipse Projects from the top Working Directory Level<br>
+The VERDI application was downloaded from CMAS Center and is located under the <br>
+/home/lizadams/apps/VERDI_1.5 directory<br>
+The eclipse working directory for VERDI is under /home/lizadams/git/VERDI
+To switch between branches, use
+
+git checkout Shapefiles | to change to the Shapefiles branch
+git checkout master     | to change to the master branch
+When using ant to build a version to run outside of eclipse, it will build the code under /home/lizadams/VERDI_1.6 and put the tar.gz file under /home/lizadams/verdi_install
 
 For help on using Egit:
 http://www.vogella.com/tutorials/EclipseGit/article.html
