@@ -1,7 +1,8 @@
 --
 --java.lang.IncompatibleClassChange.Error
 --
---When you try to run the Shapefile Branch code within Eclipse using the Run As: on a script under Bootstrap, I am getting the following error:<br>
+--When you try to run the Shapefile Branch code within Eclipse using the Run As:<br> 
+on a script under Bootstrap, I am getting the following error along with some print statements from the code<br>
 --just did corePlugin.getClass: class saf.core.runtime.corePlugin<br>
 --Method aMethod for class [Ljava.lang.String;<br>
 --aMethod: public void saf.core.runtime.CorePlugin.run(java.lang.String[])<br>
