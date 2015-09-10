@@ -5,6 +5,9 @@ Note: VERDI uses Repast Simphony for some of the UI components:<br>
 http://repast.sourceforge.net/docs.php<br>
 http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 
+VERDI uses netcdf-java<br>
+http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
+
 
 **Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
