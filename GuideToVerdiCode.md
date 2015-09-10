@@ -12,6 +12,14 @@ http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
 VERDI uses log4j for logging error messages<br>
 https://github.com/CEMPD/VERDI/wiki/Error-or-Debugging-messages-in-VERDI<br>
 
+We are currently using git.
+A local git repository is created <br>
+This directory should be in a different location than the eclipse workspace directory<br>
+You will want to use git clone to get a copy of the code with all of the branches.<br>
+You can then create a new branch and begin to work on changes.<br>
+
+https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell<br>
+
 
 **Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
