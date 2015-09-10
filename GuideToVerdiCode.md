@@ -1,6 +1,9 @@
 
 
-Description of VERDI and links to JavaDocs for code in VERDI:
+Description of VERDI and links to JavaDocs for code in VERDI:<br>
+Note: VERDI uses Repast Simphony:<br>
+http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
+
 
 **Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
