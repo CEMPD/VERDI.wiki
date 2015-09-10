@@ -2,6 +2,7 @@
 
 Description of VERDI and links to JavaDocs for code in VERDI:<br>
 Note: VERDI uses Repast Simphony for some of the UI components:<br>
+http://repast.sourceforge.net/docs/api/repast_simphony/index.html<br> 
 http://repast.sourceforge.net/docs.php<br>
 http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 
