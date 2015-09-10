@@ -1,4 +1,6 @@
--
+--
+--java.lang.IncompatibleClassChange.Error
+--
 --When you try to run the Shapefile Branch code within Eclipse using the Run As: on a script under Bootstrap, I am getting the following error:<br>
 --just did corePlugin.getClass: class saf.core.runtime.corePlugin<br>
 --Method aMethod for class [Ljava.lang.String;<br>
@@ -13,10 +15,6 @@
 --caught an InvocationTargetException in Boot.run; printing get.Clause()<br>
 --java.lang.IncompatibleClassChange.Error: Implementing class, java.lang.reflect.InvocationTargetException<br>
 --Implementing class<br>
---
---Then VERDI hangs<br>
---
---Then 
 --
 --Output from the debugger:
 --
