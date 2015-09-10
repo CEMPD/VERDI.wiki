@@ -17,6 +17,8 @@ A local git repository is created <br>
 This directory should be in a different location than the eclipse workspace directory<br>
 You will want to use git clone to get a copy of the code with all of the branches.<br>
 You can then create a new branch and begin to work on changes.<br>
+To see how we set up a chrome book that runs ubuntu to install eclipse and use git clone to get the code from github.<br>
+https://github.com/CEMPD/VERDI/wiki/Eclipse-on-ubuntu<br>
 
 https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell<br>
 
