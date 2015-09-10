@@ -17,7 +17,9 @@
 --Then VERDI hangs<br>
 --
 --Then 
+--
 --Output from the debugger:
+--
 -Event Details
 -Exception Stack trace
 -org.eclipse.core.runtime.AssertionFailedException null argument
