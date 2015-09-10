@@ -5,7 +5,7 @@ Note: VERDI uses Repast Simphony for some of the UI components:<br>
 http://repast.sourceforge.net/docs.php<br>
 http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 
-VERDI uses netcdf-java<br>
+VERDI uses netcdf-java for the file I/O<br>
 http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
 
 
