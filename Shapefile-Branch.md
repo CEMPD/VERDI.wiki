@@ -62,3 +62,7 @@ verdi_script_12km_obs_test [Java Application]
 		Daemon Thread [Timer-0] (Running)	
 		Thread [AWT-EventQueue-0] (Running)	
 	/usr/lib/jvm/java-7-openjdk-armhf/bin/java (Sep 10, 2015 1:59:10 PM)	
+--
+--When you try to run VERDI 1.6 outside of eclipse using the ant build version then you get a different error.<br>
+Exception in thread "main" lava.lang.NoClassDefFoundError: org/apache/log4j/Priority <br>
+at simphony.util.messages.MessageCenter.getMessageCenter (MessageCenter.java:66)<br>
