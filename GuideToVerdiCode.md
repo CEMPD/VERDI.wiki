@@ -6,6 +6,8 @@ http://repast.sourceforge.net/docs/api/repast_simphony/index.html<br>
 http://repast.sourceforge.net/docs.php<br>
 http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 (One problem is that the source code for repast symphony either isn't with the code, or the eclipse debugger environment isn't set up to find it)<br>
+It also supports GIS:<br>
+http://repast.sourceforge.net/repast_3/how-to/Gis_How_To.html<br>
 
 VERDI uses netcdf-java for the file I/O<br>
 http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
