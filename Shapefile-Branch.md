@@ -1,4 +1,4 @@
-Directory structure of VERDI source code for code that references openmap. (Note Jo-Ellen was trying to remove all calls to openmap, and wanted to switch to using geotools) <br>
+Directory structure and VERDI source code filenames for code that references openmap. (Note Jo-Ellen was trying to remove all calls to openmap, and wanted to switch to using geotools) <br>
 http://www.geotools.org/ <br>
 
      verdi_core
@@ -18,8 +18,71 @@ http://www.geotools.org/ <br>
                     `-- emvl
                         `-- GridShapefileWriter.java
      
+Directory structure of VERDI source code for code that references geotools. <br>
+http://www.geotools.org/ <br>
 
---
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                      `--area
+                         `--target
+                            `--GridInfo.java
+                            `--ProjectionInfo.java
+                            `--ShapeFileTableExporter.java
+                            `--Target.java
+                         `--AreaFilePanel.java
+                      `-- commandline
+                      `-- core
+                           `-- VerdiAppConfigurator.java
+                           `-- VerdiApplication.java
+                      `-- data
+                           `-- Axes.java
+                           `-- BoundingBoxer.java
+                           `-- ExtendAxes.java
+                      `-- formula
+                      `-- gis
+                          `-- AddLayerWizard.java
+                          `-- AddLayerWizardModel.java
+                          `-- FastTileAddLayerWizard.java
+                          `-- FastTileAddLayerWizardModel.java
+                          `-- FastTileEditorStep.java
+                          `-- FastTileLayerEditor.java
+                          `-- FastTileLayerPanel.java
+                          `-- FileSelectionStep.java
+                          `-- LayerEditorPanel.java
+                      `-- gui
+                          `--DataSetPanel.java
+                          `--DomainPanel.java
+                          `--VerdiListPanel.java
+                      `-- parser
+                      `-- plot
+                          `-- anim
+                             `--AnimationPanel.java
+                             `--AnimationPanelContour3D.java
+                          `-- color
+                             `--Palette.java
+                             `--PalettePanel.java
+                             `--PaletteSelectionPanel.java
+                          `-- config
+                          `-- data
+                          `-- gui
+                             `--ChartTitlesPanel.java
+                             `--FastTilePlot.java
+                             `--MapAnnotation.java
+                             `--ObsAnnotation.java
+                             `--VerdiBoundaries.java
+                             `--VerdiStyle.java
+                          `-- io
+                          `-- jfree
+                          `-- probe
+                          `-- types
+                             `--AbstractPlot.java
+                             `--AbstractTilePlot.java
+                             `--Contour3D.java
+                          `-- util
+                             `--LegendPanel.java
+                       `-- util
 --java.lang.IncompatibleClassChange.Error
 --
 --When you try to run the Shapefile Branch code within Eclipse using the Run As:<br> 
