@@ -7,7 +7,7 @@ https://docs.google.com/spreadsheets/d/17mf6OLvdYUtOA7FgLiy-C73AI4fCc39-M8NRzcRs
      - [x ] Task 2.2: Drop the old BIN format along with the shape2bin utility distributed with VERDI (Jo Ellen, June 2015)
      - [x] Task 2.3: Correct how the Net CDF-Java library performs some conversions among projections
      - [ ] Task 2.4: Correct the Areal Interpolation Plot's "save" that exports the tile plot and values instead of the polygonal values and Shapefile
-     **- [ ] Task 2.5: Replace binary map files with similar Shapefiles**
+   **- [ ] Task 2.5: Replace binary map files with similar Shapefiles**
      - [x] Task 2.5.1 began: new feature for user-configuration of Shapefiles: located utility within GeoTools that should be able to form the basis for this capability (Jo Ellen, June 2015)
      - [x] Task 2.5.2 on-going: working to enable Shapefiles in VERDI; investigating container options that will handle the geospatial requirements and provide built-in Shapefile support with an overlaid gridded raster file, X- and Y-axes, axis labels, titles, and footers (Jo Ellen, June 2015)
      -      [x] Task 2.5.3 activated support for user-provided Shapefiles (Jo Ellen, June 2015)
