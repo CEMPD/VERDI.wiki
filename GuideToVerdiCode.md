@@ -8,6 +8,8 @@ http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 (One problem is that the source code for repast symphony either isn't with the code, or the eclipse debugger environment isn't set up to find it)<br>
 It also supports GIS:<br>
 http://repast.sourceforge.net/repast_3/how-to/Gis_How_To.html<br>
+Repast Simphony may use openmap
+http://www.isti.com/libs/OpenMap/doc/api/com/bbn/openmap/proj/coords/package-use.html
 
 VERDI uses netcdf-java for the file I/O<br>
 http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
@@ -159,8 +161,12 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
      (Fixing Georeferencing capabilities in VERDI by upgrading to using GeoTools.)
      File
      (Same Pull Down Menu Option for File as Fast Tile Plot with this added:)
-     --Export Areal Plot Data to Shapefiles
-     (Same Plot Menu Options as Fast Tile Plot with this added:)
+     --Export Areal Plot Data to Shapefiles 
+GridShapeFileWriter.java (currently commented out - as EPA was reporting that the saved Shapefile wasn't correctly geo-located over a map when they imported the shapefile written by VERDI into another GIS system.<br>
+
+We may want to look at the following code for how to convert lat/lon on sphere to other projections, ie. Mercator<br>
+http://wiki.openstreetmap.org/wiki/Mercator<br>
+     (Same Plot Menu Options as Fast Tile Plot with this added:)<br>
      --Options
        --Show Area Averages
        --Show Area Totals (Clip between the grid and geographic boundaries, clip between two shapefiles (polygon shapefile and geographic boundary shapefile)
