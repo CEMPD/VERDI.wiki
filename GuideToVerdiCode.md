@@ -162,11 +162,6 @@ using the package ([saf.core.ui.actions](https://rawgit.com/CEMPD/VERDI/master/v
      File
      (Same Pull Down Menu Option for File as Fast Tile Plot with this added:)
      --Export Areal Plot Data to Shapefiles 
-GridShapeFileWriter.java (currently commented out - as EPA was reporting that the saved Shapefile wasn't correctly geo-located over a map when they imported the shapefile written by VERDI into another GIS system.<br>
-
-We may want to look at the following code for how to convert lat/lon on sphere to other projections, ie. Mercator<br>
-http://wiki.openstreetmap.org/wiki/Mercator<br>
-     (Same Plot Menu Options as Fast Tile Plot with this added:)<br>
      --Options
        --Show Area Averages
        --Show Area Totals (Clip between the grid and geographic boundaries, clip between two shapefiles (polygon shapefile and geographic boundary shapefile)
@@ -178,6 +173,12 @@ http://wiki.openstreetmap.org/wiki/Mercator<br>
         --Area Information
            --View Area Values for the Selected Formulas
               --Save as spreadsheet
+
+GridShapeFileWriter.java (currently commented out - as EPA was reporting that the saved Shapefile wasn't correctly geo-located over a map when they imported the shapefile written by VERDI into another GIS system.<br>
+
+We may want to look at the following code for how to convert lat/lon on sphere to other projections, ie. Mercator<br>
+http://wiki.openstreetmap.org/wiki/Mercator<br>
+     (Same Plot Menu Options as Fast Tile Plot with this added:)<br>
 
 *Vertical Cross Section Plot*<br>
 
