@@ -1,5 +1,5 @@
 Directory structure and VERDI source code filenames for code that references openmap. (Note Jo-Ellen was trying to remove all calls to openmap, and wanted to switch to using geotools) <br>
-http://www.geotools.org/ <br>
+
 
      verdi_core
        `-- src
