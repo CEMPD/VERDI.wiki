@@ -27,6 +27,27 @@ https://github.com/CEMPD/VERDI/wiki/Eclipse-on-ubuntu<br>
 
 https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell<br>
 
+Directory structure of VERDI source code for code that references openmap. (Note Jo-Ellen was trying to remove all calls to openmap, and wanted to switch to using geotools) <br>
+http://www.geotools.org/ <br>
+
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                      `-- plot
+                          `-- config
+                              `-- PlotConfiguration.java
+            `-- com
+                 `-- bbn
+                      `-- openmap
+                          `-- util
+                              `-- DeepCopyUtil.java
+            `-- gov
+                `-- epa
+                    `-- emvl
+                        `-- GridShapefileWriter.java
+     
+
 
 **Main Window Menu Options** - all the following options are controlled by the ([plugin.xml](https://github.com/CEMPD/VERDI/wiki/plugin.xml))
 
