@@ -8,9 +8,9 @@ http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 (One problem is that the source code for repast symphony either isn't with the code, or the eclipse debugger environment isn't set up to find it)<br>
 It also supports GIS:<br>
 http://repast.sourceforge.net/repast_3/how-to/Gis_How_To.html<br>
-Repast Simphony may use openmap (Jo Ellen is looking to replace openmap with GeoTools
-http://www.isti.com/libs/OpenMap/doc/api/com/bbn/openmap/proj/coords/package-use.html
-http://docs.geotools.org/latest/userguide/tutorial/quickstart/eclipse.html
+Repast Simphony may use openmap (Jo Ellen is looking to replace openmap with GeoTools<br>
+http://www.isti.com/libs/OpenMap/doc/api/com/bbn/openmap/proj/coords/package-use.html<br>
+http://docs.geotools.org/latest/userguide/tutorial/quickstart/eclipse.html<br>
 
 VERDI and Geotools uses Java Advanced Imaging for raster support
 (code provided with VERDI) 
