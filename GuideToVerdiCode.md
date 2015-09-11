@@ -12,13 +12,14 @@ Repast Simphony may use openmap (Jo Ellen is looking to replace openmap with Geo
 http://www.isti.com/libs/OpenMap/doc/api/com/bbn/openmap/proj/coords/package-use.html
 http://docs.geotools.org/latest/userguide/tutorial/quickstart/eclipse.html
 
-Geotools uses Java Advanced Imaging raster support
-
-VERDI uses netcdf-java for the file I/O<br>
-http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
+VERDI and Geotools uses Java Advanced Imaging for raster support
+(code provided with VERDI) 
+http://download.java.net/media/jai/builds/release/
 
 VERDI uses ImageIO read and write raster files (save image as jpg, etc)<br>
 
+VERDI uses netcdf-java for reading data in I/O API CMAQ output and WRF output files<br>
+http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
 
 VERDI uses log4j for logging error messages<br>
 https://github.com/CEMPD/VERDI/wiki/Error-or-Debugging-messages-in-VERDI<br>
