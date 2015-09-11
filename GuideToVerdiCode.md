@@ -23,7 +23,9 @@ This directory should be in a different location than the eclipse workspace dire
 You will want to use git clone to get a copy of the code with all of the branches.<br>
 You can then create a new branch and begin to work on changes.<br>
 The code that Jo Ellen worked on to remove reading bin files and using geotools for shapefiles is under the Shapefiles Branch.<br>
-More information here: 
+More information here: <br>
+https://github.com/CEMPD/VERDI/wiki/Shapefile-Branch
+
 To see how we set up a chrome book that runs ubuntu to install eclipse and use git clone to get the code from github.<br>
 https://github.com/CEMPD/VERDI/wiki/Eclipse-on-ubuntu<br>
 
