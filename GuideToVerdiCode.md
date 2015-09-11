@@ -8,11 +8,17 @@ http://repast.sourceforge.net/docs/RepastJavaGettingStarted.pdf<br>
 (One problem is that the source code for repast symphony either isn't with the code, or the eclipse debugger environment isn't set up to find it)<br>
 It also supports GIS:<br>
 http://repast.sourceforge.net/repast_3/how-to/Gis_How_To.html<br>
-Repast Simphony may use openmap
+Repast Simphony may use openmap (Jo Ellen is looking to replace openmap with GeoTools
 http://www.isti.com/libs/OpenMap/doc/api/com/bbn/openmap/proj/coords/package-use.html
+http://docs.geotools.org/latest/userguide/tutorial/quickstart/eclipse.html
+
+Geotools uses Java Advanced Imaging raster support
 
 VERDI uses netcdf-java for the file I/O<br>
 http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
+
+VERDI uses ImageIO read and write raster files (save image as jpg, etc)<br>
+
 
 VERDI uses log4j for logging error messages<br>
 https://github.com/CEMPD/VERDI/wiki/Error-or-Debugging-messages-in-VERDI<br>
