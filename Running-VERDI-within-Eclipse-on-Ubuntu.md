@@ -20,4 +20,4 @@ edu.umd.cs.piccolo.PNode.fullPaint (Unknown Source)
 
 Was able to create a Fast Tile plot and an Areal Interpolation Plot.
 
-Next, I need to put Jo Ellen's VERDI_1.6_V3 code on github as a branch, for Qun to look at.  I think this version has all of the code that read the bin files removed.
+Jo Ellen's VERDI_1.6_V3 code is on github as a branch called Shapefiles.  I think this version has all of the code that read the bin files removed.
