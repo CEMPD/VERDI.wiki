@@ -5,6 +5,8 @@ Here is a link to download the Linux 64 bit version of VERDI (our latest release
 
 Please see the developer documentation (how to download VERDI from sourceforge and set the environment variables to run VERDI within eclipse) This documentation will be updated soon to provide instructions on how to download VERDI code from github. 
 <http://sourceforge.net/projects/verdi/files/Developer%20Instructions/>
+For instructions on how to set up a developer environment and obtain the code from github, please see the link under Pages for Eclipse on Ubuntu.
+https://github.com/CEMPD/VERDI/wiki/Eclipse-on-ubuntu
 
 The VERDI User manual is also available here:
 <http://sourceforge.net/projects/verdi/files/User%20Manual/>
