@@ -9,6 +9,9 @@ Please see the developer documentation (how to download VERDI from sourceforge a
 For instructions on how to set up a developer environment and obtain the code from github, please see the link under Pages for Eclipse on Ubuntu.
 https://github.com/CEMPD/VERDI/wiki/Eclipse-on-ubuntu
 
+There is also a Guide to VERDI code on this github wiki here:
+https://github.com/CEMPD/VERDI/wiki/GuideToVerdiCode
+
 The VERDI User manual is also available here:
 <http://sourceforge.net/projects/verdi/files/User%20Manual/>
 
