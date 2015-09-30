@@ -19,3 +19,4 @@ If you wish to learn Java please use the following online course.<br>
 <http://introcs.cs.princeton.edu/java/home/>
 <p> Developers are welcome to add features and fix bugs for VERDI!<br>
 Please see Task List and JavaDoc for VERDI under Pages-><br>
+https://github.com/CEMPD/VERDI/wiki/Task-List
