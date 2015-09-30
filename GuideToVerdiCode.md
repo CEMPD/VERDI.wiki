@@ -21,6 +21,9 @@ VERDI uses ImageIO read and write raster files (save image as jpg, etc)<br>
 VERDI uses netcdf-java for reading data in I/O API CMAQ output and WRF output files<br>
 http://www.unidata.ucar.edu/blogs/news/entry/netcdf-java-library-and-tds<br>
 
+VERDI uses JFreeChart for plots other than the Fast Tile and Areal Interpolation plot<br>
+http://www.jfree.org/jfreechart/
+
 VERDI uses log4j for logging error messages<br>
 https://github.com/CEMPD/VERDI/wiki/Error-or-Debugging-messages-in-VERDI<br>
 
