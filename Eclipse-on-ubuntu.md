@@ -59,11 +59,17 @@ I then went to Eclipse>File>Import>Git>Projects from Git> Existing Local Reposit
 Then used Import Existing Eclipse Projects from the top Working Directory Level<br>
 The VERDI application was downloaded from CMAS Center and is located under the <br>
 /home/lizadams/apps/VERDI_1.5 directory<br>
+<br>
 The eclipse working directory for VERDI is under /home/lizadams/git/VERDI<br>
-To switch between branches, use<br>
+Change directories to the eclipse working directory<br>
+To switch between branches, use the following at the command line<br>
 
 git checkout Shapefiles | to change to the Shapefiles branch<br>
 git checkout master     | to change to the master branch<br>
+
+Then, once you are back in eclipse use the command File> Refresh <br>
+to refresh the code within eclipse so that it points to the Shapefile Branch. <br>
+
 When using ant to build a version to run outside of eclipse, it will build the code under /home/lizadams/VERDI_1.6 <br>
 and put the tar.gz file under /home/lizadams/verdi_install<br>
 
