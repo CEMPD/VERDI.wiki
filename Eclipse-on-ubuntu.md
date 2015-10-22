@@ -16,8 +16,8 @@ Available Software <br>
 Work with: <br>
 http://download.eclipse.org/egit/updates <br>
 
-
-
+(NOTE: next section is only if you do not already have git installed on your machine)
+also the commands are specific to ubuntu
 
 Installed git using <br>
 sudo apt-get install git <br>
@@ -27,7 +27,7 @@ Select all packages
 Eclipse will need to restart (note you may need to reinstall the egit software for each user) <br>
 
 Once egit is installed you should see Git as a pull-down option under the <br>
-File> Import> Choose Import Source <br>
+File> Import> Choose Import Source > Git> Clone URL
 
 The Egit user's guide is: https://wiki.eclipse.org/EGit/User_Guide#Getting_Started <br>
 
@@ -46,6 +46,7 @@ Repository Path: /CEMPD/VERDI.git<br>
 Need username and password<br>
 
 Branches of https://github.com/CEMPD/VERDI.git<br>
+Shapefiles<br>
 master<br>
 verdi_1.6<br>
 verdi_1.6_v1<br>
