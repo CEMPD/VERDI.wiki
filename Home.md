@@ -17,3 +17,6 @@ If you wish to learn Java please use the following online course.<br>
 <p> Developers are welcome to add features and fix bugs for VERDI!<br>
 Please see Task List and JavaDoc for VERDI under Pages-><br>
 https://github.com/CEMPD/VERDI/wiki/Task-List
+
+Issues listed above also need to be added as github issues and their status updated as tasks are completed:
+https://github.com/CEMPD/VERDI/issues
