@@ -15,8 +15,8 @@ https://docs.google.com/spreadsheets/d/17mf6OLvdYUtOA7FgLiy-C73AI4fCc39-M8NRzcRs
      - [ ] Task 2.6: Include the ability for user-configuration of Shapefiles
      - [ ] Task 2.7: VERDI will be expanded to include a limited number of additional projections per discussions with the WACO
 - [ ] Task 3: Improve VERDI's configure plot capabilities
-     - [ ] Task 3.1: Connect each plot type to the new configuration panel to allow the user to configure titles, labels, and colors appropriate for each plot type
-     - [ ] Task 3.2: Expand configuration options to include formatting axis labels
+     - [x] Task 3.1: Connect each plot type to the new configuration panel to allow the user to configure titles, labels, and colors appropriate for each plot type
+     - [x] Task 3.2: Expand configuration options to include formatting axis labels
      - [x ] Task 3.3: Create a new default color palette for the Fast Tile Plot (Jo Ellen - June 2015)
      - [ ] Task 3.4: Improve the manner in which plot type buttons are enabled/disabled based on types of loaded datasets
      - [x] Task 3.5: Add a user-configurable time delay factor when animating the 3D Contour Plot similar to that used in the Fast Tile Plot
