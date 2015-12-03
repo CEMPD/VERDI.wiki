@@ -84,43 +84,44 @@ http://www.geotools.org/ <br>
                              `--LegendPanel.java
                        `-- util
 
-AbstractTilePlot.java calls LegendAxis.java
-anl.verdi.plot.types/LegendAxis.java - builds legend
-toolBar.add(panel) build up time panel, animate panel - all get added into ?, which gets added to Toolbar, whici is a JToolBar
+AbstractTilePlot.java calls LegendAxis.java <br>
+anl.verdi.plot.types/LegendAxis.java - builds legend <br>
+toolBar.add(panel) build up time panel, animate panel - all get added into ?, <br>
+which gets added to Toolbar, which is a JToolBar<br>
 
-anl.verdi.plot.gui/PlotPanel.java 
-- menu bar with File, Configure, etc
-- Tool Bar with Timesteps
+anl.verdi.plot.gui/PlotPanel.java <br>
+- menu bar with File, Configure, etc <br>
+- Tool Bar with Timesteps <br>
 
-anl.verdi.plot.gui/FootersPanel.java calls LegendPanel
+anl.verdi.plot.gui/FootersPanel.java calls LegendPanel <br>
 
-anl.verdi.plot.util/LegendPanel.java - at the bottom of this is a unit test that we need to check
+anl.verdi.plot.util/LegendPanel.java - at the bottom of this is a unit test that we need to check <br>
 
-LegendAxis - scale Axis is a LegendAxis
+LegendAxis - scale Axis is a LegendAxis <br>
 
-LabelsPanel.java calls FootersPanel.java
-FootersPanel.java --> footer1 footer2 obs
-PlotPanel.java    --> menubar toolbar
-anl.verdi.plot.gui/ChartTitlesPanel.java calls FillConfigurator.java
-ChartTitlesPanel.java contains Subtitle1 Subtitle2
-VerdiTileChartPanel extends verdiChartPanel
-plot.getRenderer() instance of XYBlockRenderer
-XYPlot plot = (XYPLOT) chart.getPlot();
-XYItemRenderer
-XYBlockRenderer
-anl.vedi.plot.jfree/ChartPanel.java  (right click to zoom out, etc)
-plot = chart.getPlot() org.jfreechart.plot.plot
-dataArea = info.getPlotInfo().getDataArea()
-anl.verdi.plot.types/TilePlot.java - translation between screen space and geographic space for the tiles
-Rectangle2D dataArea <-- what we need to use for our data space
-need to keep it in geographic coordinates
-getScreenCoordForAxis
-getAxisCordforMouse
-createchart XYZDataset <-- how did they build it from the netCDF file?
-XYPlot = XYPlot(dataset, xAxis, Yaxis, renderer)
-chart = new JFreeChart
-chart.removeLegend() <-- took off JFreeChart Legend
-chart.setBackgroundPaint.white
+LabelsPanel.java calls FootersPanel.java <br>
+FootersPanel.java --> footer1 footer2 obs <br>
+PlotPanel.java    --> menubar toolbar <br>
+anl.verdi.plot.gui/ChartTitlesPanel.java calls FillConfigurator.java <br>
+ChartTitlesPanel.java contains Subtitle1 Subtitle2 <br>
+VerdiTileChartPanel extends verdiChartPanel <br>
+plot.getRenderer() instance of XYBlockRenderer <br>
+XYPlot plot = (XYPLOT) chart.getPlot(); <br>
+XYItemRenderer <br>
+XYBlockRenderer <br>
+anl.vedi.plot.jfree/ChartPanel.java  (right click to zoom out, etc) <br>
+plot = chart.getPlot() org.jfreechart.plot.plot <br>
+dataArea = info.getPlotInfo().getDataArea() <br>
+anl.verdi.plot.types/TilePlot.java - translation between screen space and geographic space for the tiles <br>
+Rectangle2D dataArea <-- what we need to use for our data space <br>
+need to keep it in geographic coordinates <br>
+getScreenCoordForAxis <br>
+getAxisCordforMouse <br>
+createchart XYZDataset <-- how did they build it from the netCDF file? <br>
+XYPlot = XYPlot(dataset, xAxis, Yaxis, renderer) <br>
+chart = new JFreeChart <br>
+chart.removeLegend() <-- took off JFreeChart Legend <br>
+chart.setBackgroundPaint.white <br>
 
-TilePlot calls AbstractTilePlot.java to create subTitles and to update Scale Axis
-JFreeChart create chart (XYZ Dataset data?)
+TilePlot calls AbstractTilePlot.java to create subTitles and to update Scale Axis <br>
+JFreeChart create chart (XYZ Dataset data?) <br>
