@@ -85,34 +85,78 @@ http://www.geotools.org/ <br>
                        `-- util
 
 AbstractTilePlot.java calls LegendAxis.java <br>
-anl.verdi.plot.types/LegendAxis.java - builds legend <br>
+
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                     `--plot
+                        `--types
+                            `--LegendAxis.java - builds legend <br>
+
+
 toolBar.add(panel) build up time panel, animate panel - all get added into ?, <br>
 which gets added to Toolbar, which is a JToolBar<br>
 
-anl.verdi.plot.gui/PlotPanel.java <br>
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                     `--plot
+                         `--gui
+                            `--PlotPanel.java <br>
+PlotPanel.java contains:
 - menu bar with File, Configure, etc <br>
 - Tool Bar with Timesteps <br>
 
-anl.verdi.plot.gui/FootersPanel.java calls LegendPanel <br>
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                     `--plot
+                         `--gui
+                            `--FootersPanel.java calls LegendPanel <br>
 
-anl.verdi.plot.util/LegendPanel.java - at the bottom of this is a unit test that we need to check <br>
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                     `--plot
+                        `--util
+                           `--LegendPanel.java - at the bottom of this is a unit test that we need to check <br>
 
 LegendAxis - scale Axis is a LegendAxis <br>
 
 LabelsPanel.java calls FootersPanel.java <br>
 FootersPanel.java --> footer1 footer2 obs <br>
 PlotPanel.java    --> menubar toolbar <br>
-anl.verdi.plot.gui/ChartTitlesPanel.java calls FillConfigurator.java <br>
+
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                     `--plot
+                        `--gui
+                            `--ChartTitlesPanel.java calls FillConfigurator.java <br>
+
 ChartTitlesPanel.java contains Subtitle1 Subtitle2 <br>
-VerdiTileChartPanel extends verdiChartPanel <br>
+VerdiTileChartPanel extends VerdiChartPanel <br>
 plot.getRenderer() instance of XYBlockRenderer <br>
 XYPlot plot = (XYPLOT) chart.getPlot(); <br>
 XYItemRenderer <br>
 XYBlockRenderer <br>
-anl.vedi.plot.jfree/ChartPanel.java  (right click to zoom out, etc) <br>
+
+anl.verdi.plot.jfree/ChartPanel.java  (right click to zoom out, etc) <br>
 plot = chart.getPlot() org.jfreechart.plot.plot <br>
 dataArea = info.getPlotInfo().getDataArea() <br>
-anl.verdi.plot.types/TilePlot.java - translation between screen space and geographic space for the tiles <br>
+
+     verdi_core
+       `-- src
+            `-- anl
+                 `-- verdi
+                     `--plot
+                        `--types
+                           `--TilePlot.java - translation between screen space and geographic space for the tiles <br>
 Rectangle2D dataArea <-- what we need to use for our data space <br>
 need to keep it in geographic coordinates <br>
 getScreenCoordForAxis <br>
