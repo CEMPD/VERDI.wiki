@@ -105,10 +105,11 @@ which gets added to Toolbar, which is a JToolBar<br>
                      `--plot
                          `--gui
                             `--PlotPanel.java <br>
-PlotPanel.java contains:
+
+
+PlotPanel.java contains:<br>
 - menu bar with File, Configure, etc <br>
 - Tool Bar with Timesteps <br>
-
 
      verdi_core
        `-- src
@@ -118,6 +119,8 @@ PlotPanel.java contains:
                          `--gui
                             `--FootersPanel.java calls LegendPanel <br>
 
+
+<br>
      verdi_core
        `-- src
             `-- anl
