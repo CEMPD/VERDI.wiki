@@ -84,6 +84,9 @@ http://www.geotools.org/ <br>
                              `--LegendPanel.java
                        `-- util
 
+
+Investigating the code within VERDI that creates the Titles, Legend, Tick Marks, and the Plot Area<br>
+Notes from 12/03/2015<br>
 AbstractTilePlot.java calls LegendAxis.java <br>
 
      verdi_core
