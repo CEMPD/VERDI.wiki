@@ -109,6 +109,7 @@ PlotPanel.java contains:
 - menu bar with File, Configure, etc <br>
 - Tool Bar with Timesteps <br>
 
+
      verdi_core
        `-- src
             `-- anl
@@ -130,6 +131,7 @@ LegendAxis - scale Axis is a LegendAxis <br>
 LabelsPanel.java calls FootersPanel.java <br>
 FootersPanel.java --> footer1 footer2 obs <br>
 PlotPanel.java    --> menubar toolbar <br>
+ 
 
      verdi_core
        `-- src
