@@ -5,26 +5,27 @@ RELEASE NOTES FOR VERDI V1.6 alpha
 These notes describe the differences between the VERDI 1.6 alpha release and the previous public release v1.5.
 
 NEW FEATURES IN V1.6 alpha:
-GIS Layers in the Tile Plot now use shapefiles directly. The shape2bin conversion program is no longer needed.
-Additional GIS layers can be added via user-provided shapefiles.
-The default GIS layers (i.e. World, North America, USA States, etc.) have been updated with new shapefiles.
-Tile Plot data can be exported as a shapefile.
-GIS layers are now drawn using the GeoTools library, which has improved coordinate reference system handling.
-Many plots now support themes, with new font and color options.
-New plot configuration options have been added, including disabling the legend.
-The Tile Plot has a new default color palette.
+* GIS Layers in the Tile Plot now use shapefiles directly. 
+* The shape2bin conversion program is no longer needed.
+* Additional GIS layers can be added via user-provided shapefiles.
+* The default GIS layers (i.e. World, North America, USA States, etc.) have been updated with new shapefiles.
+* Tile Plot data can be exported as a shapefile.
+* GIS layers are now drawn using the GeoTools library, which has improved coordinate reference system handling.
+* Many plots now support themes, with new font and color options.
+* New plot configuration options have been added, including disabling the legend.
+* The Tile Plot has a new default color palette.
 
 BUG FIXES IN V1.6 alpha:
-Fixed handling of blank plot titles.
-Fixed a problem removing files from the Area Files panel.
-Fixed a problem reading saved project files.
-Changed the assumed Earth radius to 6,370 km for data files in Lambert, Mercator, or UTM projections.
+* Fixed handling of blank plot titles.
+* Fixed a problem removing files from the Area Files panel.
+* Fixed a problem reading saved project files.
+* Changed the assumed Earth radius to 6,370 km for data files in Lambert, Mercator, or UTM projections.
 
 KNOWN ISSUES IN V1.6 alpha:
-GIS layer customization is not supported.
-GIS layers don't display properly for polar stereographic projections.
-Shapefiles for areal interpolation must use units of degrees (not meters) and should use the following datum:
-  DATUM["unknown", SPHEROID["SPHERE", 6370000.0, 0.0], TOWGS84[0, 0, 0]]
+* GIS layer customization is not supported.
+* GIS layers don't display properly for polar stereographic projections.
+* Shapefiles for areal interpolation must use units of degrees (not meters) and should use the following datum:
+* DATUM["unknown", SPHEROID["SPHERE", 6370000.0, 0.0], TOWGS84[0, 0, 0]]
 
 
 ------------------------------
@@ -39,29 +40,29 @@ These notes describe the differences between current version 1.5 and the previou
         Build Environment
 
 NEW FEATURES IN V1.5:
-Java3D binaries are provided with the installation.
-All messages are now passed through a single logger.
-Updated underlying libraries to Java 7-compatibility.
-Streamlined installation. Administrator privileges are no longer required to install VERDI.
-Now Released on 64-bit Windows 7 in addition to 32-bit and 64-bit Linux, 32-bit Windows 7 and Mac
+* Java3D binaries are provided with the installation.
+* All messages are now passed through a single logger.
+* Updated underlying libraries to Java 7-compatibility.
+* Streamlined installation. Administrator privileges are no longer required to install VERDI.
+* Now Released on 64-bit Windows 7 in addition to 32-bit and 64-bit Linux, 32-bit Windows 7 and Mac
 
 BUG FIXES IN V1.5:
-Replaced Vector Plot with Vector Overlay of the Fast Tile Plot.
-Fixed the calculation for areal interpolation for variables that did not have units of deposition (g/ha).
-Fixed the -subdomain option for the batch scripting method.
-Fixed the print output format from the Fast Tile Plot.
-Fixed printing from the contour plot.
+* Replaced Vector Plot with Vector Overlay of the Fast Tile Plot.
+* Fixed the calculation for areal interpolation for variables that did not have units of deposition (g/ha).
+* Fixed the -subdomain option for the batch scripting method.
+* Fixed the print output format from the Fast Tile Plot.
+* Fixed printing from the contour plot.
 
 KNOWN ISSUES IN V1.5:
-Export to shapefile has been disabled pending a geolocation bug fix.
-Export shapefile from the Areal Interpolation plot provides a shapefile of the gridded data instead of the geographic polygons.
-Using an 8-color bin default, the two middle colors are very similar.
-Periods in the variable name are not accepted by VERDI, need to use _ or other value. (PM2.5 - use PM2_5 as an alternative).
-Formula calculations for mint, maxt, minx, maxx, miny, maxy, minz, maxz do not work.
-Need additional support for user configuration of plots including the Vertical Cross Section, Time Series, Time Series Bar, and Scatter plot.
+* Export to shapefile has been disabled pending a geolocation bug fix.
+* Export shapefile from the Areal Interpolation plot provides a shapefile of the gridded data instead of the geographic polygons.
+* Using an 8-color bin default, the two middle colors are very similar.
+* Periods in the variable name are not accepted by VERDI, need to use _ or other value. (PM2.5 - use PM2_5 as an alternative).
+* Formula calculations for mint, maxt, minx, maxx, miny, maxy, minz, maxz do not work.
+* Need additional support for user configuration of plots including the Vertical Cross Section, Time Series, Time Series Bar, and Scatter plot.
 
 BUILD ENVIRONMENT FOR V1.5:
-Java 7 - java version "1.7.0_71" Java(TM) SE Runtime Environment (build 1.7.0_71)
+* Java 7 - java version "1.7.0_71" Java(TM) SE Runtime Environment (build 1.7.0_71)
 
 ------------------------------
 RELEASE NOTES FOR VERDI V1.4.1
@@ -74,37 +75,35 @@ These notes describe the differences between the previous public releases of VER
         Build Environment
 
 NEW FEATURES IN V1.4.1:
-Added configuration capability to the Vertical Cross Section Plot to allow user to set the color palette and minimum and maximum values for the legend.Added ASCII observational data supported time zones: EST, EDT, PST, PDT, MST, MDT, CSD, CDT, HAST, HADT, AKST, AKDT, LST, LDT, and GMT/UTC. Previously VERDI had supported only UTC.
-Added option to allow user to specify the base map within the command line script option –mapName.Added ability to use an alphanumeric string value for the Site ID in an ASCII observational dataset.
-Modified the netCDF Java library to include the capability to read additional variables from WRF files (e.g., land use fraction).
-Modified the help documentation within the VERDI GUI, linking to the PDF and html versions of the documentation, rather than an ASCII file, to facilitate searches.
+* Added configuration capability to the Vertical Cross Section Plot to allow user to set the color palette and minimum and maximum values for the legend.
+* Added ASCII observational data supported time zones: EST, EDT, PST, PDT, MST, MDT, CSD, CDT, HAST, HADT, AKST, AKDT, LST, LDT, and GMT/UTC. Previously VERDI had supported only UTC.
+* Added option to allow user to specify the base map within the command line script option –mapName.Added ability to use an alphanumeric string value for the Site ID in an ASCII observational dataset.
+* Modified the netCDF Java library to include the capability to read additional variables from WRF files (e.g., land use fraction).
+* Modified the help documentation within the VERDI GUI, linking to the PDF and html versions of the documentation, rather than an ASCII file, to facilitate searches.
 
 BUG FIXES IN V1.4.1:
-Configuration File: Fixed issue with obtaining correct legend, color scale, and title when using -configFile option in command line script method, and when saving and loading i
+* Configuration File: Fixed issue with obtaining correct legend, color scale, and title when using -configFile option in command line script method, and when saving and loading i
 nteractively.
-CAMx: Fixed issue with loading CAMx files.
-Fast tile plot: When a configuration file set the lowest value to zero, when switching to a log scale, VERDI incorrectly set all values to zero. To avoid taking the log of zero
+* CAMx: Fixed issue with loading CAMx files.
+* Fast tile plot: When a configuration file set the lowest value to zero, when switching to a log scale, VERDI incorrectly set all values to zero. To avoid taking the log of zero
 , VERDI calculates the log of the full range.
-Fast tile plot, -subDomain xmin ymin xmax ymax: VERDI was relabeling the grid on the starting at (1,1) rather than at (xmin, ymin), which resulted in losing subdomain plot loca
+* Fast tile plot, -subDomain xmin ymin xmax ymax: VERDI was relabeling the grid on the starting at (1,1) rather than at (xmin, ymin), which resulted in losing subdomain plot loca
 tion within the full domain.
-Fast tile plot, -levelRange indexing issue, -levelRange 1 2: VERDI subsetted the data and provided levels 2 and 3, rather than levels 1 and 2.
-Fixed polar stereographic mapping issue within VERDI by modifying the netCDF Java to remove the M3IOVGGridConvention.java so that these files would be read using the M3IOConven
+* Fast tile plot, -levelRange indexing issue, -levelRange 1 2: VERDI subsetted the data and provided levels 2 and 3, rather than levels 1 and 2.
+* Fixed polar stereographic mapping issue within VERDI by modifying the netCDF Java to remove the M3IOVGGridConvention.java so that these files would be read using the M3IOConven
 tion.java convention.
-Areal interpolation plot: Fixed bug with how NaNs are handled.
-Areal interpolation plot: Changed the item "show grid" to "show gridded data".
-Batch Scripting: Hide the splash screen, to increase speed in creating plots.
-Tiff export issue was fixed. (Note: On Windows 32 machines, you may need to install an application that can display tiff images to correctly view the image that VERDI creates.)
-Shapefile export: Fixed a bug in writing shapefiles (bug was identified using Excel and UDig).
-Loading data: Fixed an issue with loading data that had units that contained multiple slashes (for example: kg/ha/m2).
-Loading data: Fixed an issue with loading data that had units strings that were empty.
+* Areal interpolation plot: Fixed bug with how NaNs are handled.
+* Areal interpolation plot: Changed the item "show grid" to "show gridded data".
+* Batch Scripting: Hide the splash screen, to increase speed in creating plots.
+* Tiff export issue was fixed. (Note: On Windows 32 machines, you may need to install an application that can display tiff images to correctly view the image that VERDI creates.)
+* Shapefile export: Fixed a bug in writing shapefiles (bug was identified using Excel and UDig).
+* Loading data: Fixed an issue with loading data that had units that contained multiple slashes (for example: kg/ha/m2).
+* Loading data: Fixed an issue with loading data that had units strings that were empty.
 
 KNOWN ISSUES IN V1.4.1
-Contour Plot: If the contour plot doesn’t work on Windows 32, install DirectX SDK from http://www.microsoft.com/en-us/download/details.aspx?id=6812
-Script options to specify time within a formula using the following notation are not supported: s=VARNAME[1]:time. For example: for s=PM25_TOT[1]:5-PM25_TOT[2]:5 -g tile, VERDI
- plots the first hour in the dataset [1] not the 5th hour. The notation -ts=5 does work, but this option does not allow the user to create formulas using multiple time steps su
-ch as calculating 8-hour average ozone: s=((O3[1]:1+O3[1]:2+O3[1]:3+O3[1]:4+O3[1]:5+O3[1]:6+O3[1]:7+O3[1]:8)/8).
-Areal interpolation plot: When changing between different views, using Options> Show Area Averages, Options> Show Area Totals, and Options> Show Gridded Data, the min/max value
-s are not updated correctly (always shows the min/max for the gridded data, rather than changing to the option selected by the user).
+* Contour Plot: If the contour plot doesn’t work on Windows 32, install DirectX SDK from http://www.microsoft.com/en-us/download/details.aspx?id=6812
+* Script options to specify time within a formula using the following notation are not supported: s=VARNAME[1]:time. For example: for s=PM25_TOT[1]:5-PM25_TOT[2]:5 -g tile, VERDI plots the first hour in the dataset [1] not the 5th hour. The notation -ts=5 does work, but this option does not allow the user to create formulas using multiple time steps such as calculating 8-hour average ozone: s=((O3[1]:1+O3[1]:2+O3[1]:3+O3[1]:4+O3[1]:5+O3[1]:6+O3[1]:7+O3[1]:8)/8).
+* Areal interpolation plot: When changing between different views, using Options> Show Area Averages, Options> Show Area Totals, and Options> Show Gridded Data, the min/max values are not updated correctly (always shows the min/max for the gridded data, rather than changing to the option selected by the user).
 
 BUILD ENVIRONMENT FOR V1.4.1:
 Java 6 - java version "1.6.0_35" Java(TM) SE Runtime Environment (build 1.6.0_35)
